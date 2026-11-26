@@ -33,12 +33,14 @@ export const cases: ClientCase[] = [
     sector: 'AI social media for professional services',
     role: 'Marketing lead and customer success',
     duration: '2+ years, ongoing',
-    updated: '2026-09',
+    updated: '2026-11',
     what:
       'Willow is an AI social media platform for professional-services firms: a platform, posts built from a profile of the business, and a dedicated coach, published across LinkedIn, Instagram, Facebook and X. The buyer is the firm owner or managing partner.',
     did: [
       'Run the social media programme',
       'Relaunched the website: migrated off Webflow, rebuilt with Claude, and shipped it without an SEO hit',
+      'Grew willow.co to 620 pages in two languages, with automated checks for redirects, schema and translations',
+      'Moved the average Google position from 15 to 9 in a year, with clicks steady near 1,000 a month',
       'Built the customer case study engine: weekly at the start, closer to monthly now',
       'Wrote the onboarding email sequence new customers land in',
       'Worked on pricing strategy and the rate card behind it',
@@ -53,11 +55,13 @@ export const cases: ClientCase[] = [
     sector: 'Physical AI and robotics',
     role: 'Marketing and growth lead',
     duration: 'Ongoing since February 2026',
-    updated: '2026-09',
+    updated: '2026-11',
     what:
       'ZYGO builds a software platform for physical AI agents: robots that take on the dull, dangerous and difficult work so hybrid teams can cover more ground. Deeptech, technical founders, and a category most buyers have not shopped for before.',
     did: [
       'Built the go-to-market motion from scratch, with no marketing function in place',
+      'Led positioning and messaging for the new website, live a day before the seed announcement',
+      'Built the after-sale flow in Attio, tracking each robot from order to activation',
       'Set up the CRM in Attio, with website forms routing straight into it',
       'Put prospect detection and visitor tracking in place',
       'Built the content model for the company plus both founders\' personal brands',

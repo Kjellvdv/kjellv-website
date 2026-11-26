@@ -17,6 +17,8 @@ export default defineConfig({
   // of these instead. Kept in sync with nothing else: this is now the only
   // source of truth for the old URLs.
   redirects: {
+    // Fractional / early-stage page, replaced by /services (2026-11-26).
+    '/fractional-marketing': '/services',
     '/how-i-publish-one-success-story-every-single-week-and-how-you-can-too': '/blog/how-i-publish-one-success-story-every-single-week-and-how-you-can-too/',
     '/how-social-media-shaped-my-career-and-changed-my-life': '/blog/how-social-media-shaped-my-career-and-changed-my-life/',
     '/some-thoughts-on-business-and-marketing': '/blog/some-thoughts-on-business-and-marketing/',

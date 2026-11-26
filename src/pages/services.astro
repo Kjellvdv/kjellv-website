@@ -6,13 +6,17 @@ import ClientLogos from '../components/ClientLogos.astro';
 import ContactCTA from '../components/ContactCTA.astro';
 import ContactButtons from '../components/ContactButtons.astro';
 
+// Freelance B2B marketer for tech companies of any size (Kjell, 2026-11-26).
+// Two paths, mirroring Very Klear: one scoped project, or ongoing at one to
+// three days a week. Replaces the fractional / early-stage page, which now
+// redirects here from /fractional-marketing.
 ---
 
 <BaseLayout
-  title="Fractional head of marketing for early-stage B2B tech — Kjell Vandevyvere"
-  description="Fractional head of marketing for early-stage B2B tech. One person owns strategy and execution: positioning, website, CRM setup and the content motion."
+  title="Freelance B2B marketing for tech companies — Kjell Vandevyvere"
+  description="Freelance B2B marketing for tech companies of any size: positioning, go-to-market strategy and content engineering, as one project or ongoing."
 >
-  <Nav currentPath="/fractional-marketing" />
+  <Nav currentPath="/services" />
 
   <main>
 
@@ -20,10 +24,10 @@ import ContactButtons from '../components/ContactButtons.astro';
     <section class="max-w-6xl mx-auto px-6 pt-24 md:pt-32 pb-24 md:pb-28">
       <div class="max-w-3xl">
         <h1 class="font-display font-600 text-4xl sm:text-5xl lg:text-[3.25rem] wonk leading-[1.05] text-text-main mb-6">
-          <span class="text-coral">Fractional head of marketing</span> for early-stage B2B tech companies.
+          <span class="text-coral">Freelance B2B marketing</span> for tech companies.
         </h1>
         <p class="text-lg text-text-secondary font-body leading-relaxed mb-8 max-w-xl">
-          One person owns strategy and execution, whether you're looking for a new website, better positioning, CRM setup or other projects to get your marketing engine up and running. Senior ownership from day one, without the cost and the wait of a full-time hire.
+          Positioning, go-to-market strategy and content engineering for tech companies, from a first launch to an established platform. Bring me in for one scoped project, or keep me in the team one to three days a week.
         </p>
         <ContactButtons label="Want to talk it through?" />
       </div>
@@ -31,10 +35,8 @@ import ContactButtons from '../components/ContactButtons.astro';
 
     <ClientLogos />
 
-    <!-- ─── THE ENGAGEMENT ────────────────────────────────────────── -->
+    <!-- ─── RECOGNITION ───────────────────────────────────────────── -->
     <section class="max-w-6xl mx-auto px-6 py-24 md:py-32">
-
-      <!-- Recognition first: the reader finds their own week before the offer -->
       <div class="mb-14">
         <h2 class="font-display font-600 text-3xl sm:text-4xl text-text-main leading-snug">
           Do you recognise any of these situations?
@@ -44,12 +46,12 @@ import ContactButtons from '../components/ContactButtons.astro';
       <div class="bg-white rounded-3xl border border-divider shadow-soft p-8 sm:p-10">
         <ul class="space-y-4">
           {[
-            'Your first marketing hire or fractional GTM just left',
-            'Your only marketer is a junior doing their best without anyone to steer them',
-            'You\'ve been doing the marketing yourself and it\'s the thing that slips every week',
-            'You closed a round and you\'re ready to accelerate GTM',
-            'You tried the obvious stuff: a LinkedIn post, a landing page... but nothing moved the needle',
-            'The first customers came through your network but you\'re struggling to scale beyond that',
+            'Your marketer or freelancer left, and the work stopped with them',
+            'Your marketing team works hard, but nobody senior steers what it works on',
+            'Your website, your deck and your LinkedIn page each tell a slightly different story',
+            'You launched a product or closed a round, and marketing has to catch up',
+            'Every new piece of content starts from a blank page and takes weeks',
+            'Your team uses AI tools, but nobody set them up to sound like your company',
           ].map((item) => (
             <li class="flex items-start gap-3 text-base font-body text-text-main">
               <span class="w-1.5 h-1.5 rounded-full bg-coral mt-2.5 flex-shrink-0"></span>
@@ -58,42 +60,69 @@ import ContactButtons from '../components/ContactButtons.astro';
           ))}
         </ul>
       </div>
-
     </section>
 
-    <!-- ─── THE OFFER ─────────────────────────────────────────────── -->
+    <!-- ─── TWO WAYS TO WORK ──────────────────────────────────────── -->
     <section class="max-w-6xl mx-auto px-6 pb-24 md:pb-32">
       <div class="mb-14">
         <h2 class="font-display font-600 text-3xl sm:text-4xl text-text-main leading-snug">
-          Let's build and improve your marketing foundation from end to end.
+          Work together on one project, or keep me on.
         </h2>
-        <p class="mt-4 text-text-secondary font-body leading-relaxed">
-          Your current GTM has a clear problem: nobody owns marketing at a senior level. So the work happens in pieces, and the pieces don't line up.
-        </p>
-        <p class="mt-4 text-text-secondary font-body leading-relaxed">
-          A prospect reads your website, then a LinkedIn post, then your sales deck, and gets three slightly different explanations of what you do. Every new piece gets argued out from scratch because there's no agreed version to write from, and nobody can take the work over without you checking every line.
-        </p>
       </div>
 
-      <p class="text-xs font-body font-600 uppercase tracking-wider text-text-secondary mb-6">What gets built</p>
-      <div class="grid md:grid-cols-2 gap-6 md:gap-8 mb-8">
+      <div class="grid md:grid-cols-2 gap-6 md:gap-8">
         {[
-          { title: 'Positioning and messaging', body: 'ICP, value proposition, and the story your buyer needs before they engage.' },
-          { title: 'A website that converts', body: 'Copy and structure built around the positioning, not a redesign exercise.' },
-          { title: 'A content motion you can sustain', body: 'The channel that matches your buyer, set up or rebuilt, and running before I leave.' },
-          { title: 'Tools and setup', body: 'CRM, analytics and automation for your stage, wired together so the workflows and connectors actually run.' },
+          { title: 'Start with one project', body: 'One clearly scoped piece of work, like a positioning project, a go-to-market plan or a content system. You judge it on its own, and only then decide whether anything else is worth adding.' },
+          { title: 'Keep me on one to three days a week', body: 'I join your team for at least three months. I start from the strategy, build the systems behind it and do the operational work too, so nothing waits for a handover.' },
         ].map((item) => (
-          <div class="bg-white rounded-3xl border border-divider shadow-soft p-8 sm:p-10 flex flex-col">
+          <div class="bg-white rounded-3xl border border-divider shadow-soft p-8 sm:p-10">
             <p class="font-display font-600 text-xl text-text-main leading-snug mb-3">{item.title}</p>
             <p class="text-base font-body text-text-secondary leading-relaxed">{item.body}</p>
           </div>
         ))}
       </div>
+    </section>
 
-      <p class="text-sm font-body text-text-secondary leading-relaxed">
-        <strong class="text-text-main font-600">Scope decides the engagement.</strong> Some companies need a positioning sprint and a website. Others want the full foundation plus ongoing execution. We work that out before anything starts.
-      </p>
+    <!-- ─── THREE KINDS OF PROJECT ────────────────────────────────── -->
+    <section class="max-w-6xl mx-auto px-6 pb-24 md:pb-32">
+      <div class="mb-14">
+        <h2 class="font-display font-600 text-3xl sm:text-4xl text-text-main leading-snug">
+          Most projects start in one of three places.
+        </h2>
+      </div>
 
+      <div class="grid md:grid-cols-3 gap-6 md:gap-8">
+        {[
+          {
+            title: 'Sharpen your positioning',
+            body: 'Positioning is the foundation, so the messaging, the website and the campaigns all follow from it.',
+            questions: ['Which market does your buyer put you in?', 'Who is your best-fit customer?', 'Why do they pick you over the alternative?'],
+          },
+          {
+            title: 'Choose your go-to-market',
+            body: 'A go-to-market strategy gives the team one focus instead of a little bit of everything.',
+            questions: ['Which channels, and which ones not?', 'A lot of content, or fewer pieces with more depth?', 'What do sales, marketing and product each own?'],
+          },
+          {
+            title: 'Engineer your content',
+            body: 'Content engineering means building the systems behind your content: one source for your positioning and voice, pipelines that draft from it, and checks before anything ships.',
+            questions: ['Can a draft reach review in a day instead of a week?', 'Does every page draw on the same positioning?', 'Could a new marketer publish on-brand in their first week?'],
+          },
+        ].map((item) => (
+          <div class="bg-white rounded-3xl border border-divider shadow-soft p-8 sm:p-10 grid grid-rows-subgrid row-span-3 gap-y-0">
+            <p class="font-display font-600 text-xl text-text-main leading-snug mb-3">{item.title}</p>
+            <p class="text-base font-body text-text-secondary leading-relaxed mb-6">{item.body}</p>
+            <ul class="space-y-3">
+              {item.questions.map((q) => (
+                <li class="flex items-start gap-3 text-sm font-body text-text-main leading-relaxed">
+                  <span class="w-1.5 h-1.5 rounded-full bg-coral mt-2 flex-shrink-0"></span>
+                  {q}
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
     </section>
 
     <!-- ─── WHO IT'S FOR ──────────────────────────────────────────── -->
@@ -106,12 +135,12 @@ import ContactButtons from '../components/ContactButtons.astro';
 
       <div class="grid md:grid-cols-2 gap-6 md:gap-8">
         <div class="rounded-3xl border p-8 sm:p-10" style="background: rgba(138, 155, 118, 0.08); border-color: rgba(138, 155, 118, 0.35);">
-          <p class="text-xs font-body font-600 uppercase tracking-wider text-sage-deep mb-4">Built for</p>
+          <p class="font-display font-600 text-xl text-text-main leading-snug mb-5">It fits if you're</p>
           <ul class="space-y-4">
             {[
-              'Early-stage B2B tech: fintech, deeptech, HRtech, SaaS and infra',
-              'A product that is live, even if revenue or customers are still early, and real budget behind the marketing whether you raised or bootstrapped',
-              'Something technical enough that the marketing falls apart when whoever writes it doesn\'t understand what is being sold',
+              'a tech company with a product that\'s live or about to launch',
+              'a B2B business: SaaS, fintech, deeptech, HRtech or infrastructure',
+              'a product technical enough that the marketing falls apart when the writer doesn\'t understand it',
             ].map((item) => (
               <li class="flex items-start gap-2.5 text-sm font-body text-text-main leading-relaxed">
                 <span class="text-sage-deep mt-0.5 flex-shrink-0 font-600">&#10003;</span>
@@ -121,12 +150,12 @@ import ContactButtons from '../components/ContactButtons.astro';
           </ul>
         </div>
         <div class="rounded-3xl border p-8 sm:p-10" style="background: rgba(215, 98, 98, 0.07); border-color: rgba(215, 98, 98, 0.3);">
-          <p class="text-xs font-body font-600 uppercase tracking-wider text-coral mb-4">Not for</p>
+          <p class="font-display font-600 text-xl text-text-main leading-snug mb-5">It doesn't fit if you're</p>
           <ul class="space-y-4">
             {[
-              'Companies with a marketing lead already, since this role is the owner rather than an extra pair of hands',
-              'B2C, e-commerce and agencies, where the buying decision works differently',
-              'Anything pre-product, where there is nothing to position yet',
+              'a small local business',
+              'a consumer brand or an e-commerce shop',
+              'a company before its first product, with nothing to position yet',
             ].map((item) => (
               <li class="flex items-start gap-2.5 text-sm font-body text-text-main leading-relaxed">
                 <span class="text-coral mt-0.5 flex-shrink-0 font-600">&times;</span>
@@ -136,40 +165,38 @@ import ContactButtons from '../components/ContactButtons.astro';
           </ul>
         </div>
       </div>
-
-
     </section>
 
-    <!-- ─── THE GTM DASHBOARD ─────────────────────────────────────── -->
+    <!-- ─── CONTENT ENGINEERING ───────────────────────────────────── -->
     <section class="max-w-6xl mx-auto px-6 pb-24 md:pb-32">
       <div class="mb-14">
         <h2 class="font-display font-600 text-3xl sm:text-4xl text-text-main leading-snug">
-          The GTM dashboard keeps it all saying the same thing.
+          Content engineering keeps every page saying the same thing.
         </h2>
         <p class="mt-4 text-text-secondary font-body leading-relaxed">
-          Marketing drifts when the thinking behind it lives in someone's head. So every engagement runs through a dashboard I built for this, where each brand gets its own structured vault instead of a folder of documents nobody opens twice.
+          Marketing drifts when the thinking behind it lives in someone's head. That's why I put the thinking in files first, and then build the systems that write from those files.
         </p>
       </div>
 
       <div class="flex flex-col gap-6 mb-8">
         {[
-          { step: 'The layers', body: 'ICP, market and alternatives, messaging, products, voice and brand each live as their own file. Customer transcripts feed the ICP, the ICP feeds positioning, and positioning feeds messaging, so nothing downstream gets invented.' },
-          { step: 'The output', body: 'Website copy, LinkedIn posts, the sales deck and email sequences all derive from those files. They tell the same story because they trace back to the same source, not because someone remembered to check.' },
-          { step: 'What it changes', body: 'The next piece stops being argued out from scratch, and someone else can pick the work up without you reading every line. On-brand becomes a checkable property rather than a matter of taste.' },
+          { title: 'One source holds the story', body: 'Your ICP, positioning, messaging and voice each live as a file in one brand vault. I put them together from customer interviews in a GTM dashboard I built for my own client work, so nothing downstream gets invented.' },
+          { title: 'Pipelines write from that source', body: 'Blog posts, case studies, social posts and web pages get drafted from those files. Then every draft passes a review agent, a panel of three AI readers modelled on your ideal customers, and me as the final check.' },
+          { title: 'Checks catch the drift', body: 'On the website, automated checks cover redirects, schema and translations, so a site of hundreds of pages stays correct without anyone clicking through every page.' },
         ].map((item) => (
           <div class="bg-white rounded-3xl border border-divider shadow-soft p-8 sm:p-10">
-            <p class="text-xs font-body font-600 uppercase tracking-wider text-coral mb-4">{item.step}</p>
+            <p class="font-display font-600 text-xl text-text-main leading-snug mb-3">{item.title}</p>
             <p class="text-base font-body text-text-secondary leading-relaxed max-w-3xl">{item.body}</p>
           </div>
         ))}
       </div>
 
       <p class="text-sm font-body text-text-secondary leading-relaxed">
-        It started as a chat agent for ICP and positioning, and became a proper app once the pieces needed to connect. More on how it works, and the rest of the AI systems behind this, in <a href="/blog/how-i-use-ai-for-b2b-marketing/" class="text-coral font-600 hover:underline">how I use AI for B2B marketing</a>. The messaging it produces follows the structure in <a href="/blog/how-to-write-a-messaging-guide/" class="text-coral font-600 hover:underline">how to write a messaging guide</a>.
+        At Willow, that setup runs a 620-page site in two languages. There's more on the AI systems behind it in <a href="/blog/how-i-use-ai-for-b2b-marketing/" class="text-coral font-600 hover:underline">how I use AI for B2B marketing</a>, and on the messaging structure in <a href="/blog/how-to-write-a-messaging-guide/" class="text-coral font-600 hover:underline">how to write a messaging guide</a>.
       </p>
     </section>
 
-    <!-- ─── HOW IT WORKS ──────────────────────────────────────────── -->
+    <!-- ─── COMPARISON ────────────────────────────────────────────── -->
     <section class="max-w-6xl mx-auto px-6 pb-24 md:pb-32">
       <div class="mb-14 max-w-2xl">
         <h2 class="font-display font-600 text-3xl sm:text-4xl text-text-main leading-snug">
@@ -183,22 +210,20 @@ import ContactButtons from '../components/ContactButtons.astro';
       <div class="bg-white rounded-3xl border border-divider shadow-soft overflow-hidden">
         <div class="grid md:grid-cols-3">
           {[
-            { label: "Strategy consultants", headline: "Deliver decks instead of results.", body: "Expensive, slow, and then the deck gets handed to a team who then has to figure out what to do with it. The translation from strategy to shipped thing is on you.", me: false },
-            { label: "Freelance operators and agencies", headline: "Run the channel you ask for, whether or not it fits.", body: "Execute tactics without strategic context. Content ships, emails ship, ads ship. Nobody checks whether the positioning underneath holds up, so the signals don't compound.", me: false },
-            { label: "Working with me", headline: "One person. Strategy and execution. No handoff.", body: "Product marketing depth where generalists fall short. Starts with how your buyer moves from problem-aware to decision-ready. Stays hands-on through delivery: the positioning, the website, the sales deck, the content. AI-native workflow that compounds output week over week.", me: true },
+            { headline: "Strategy consultants deliver a deck and leave.", body: "The deck lands with a team that has to work out what to do with it, so turning strategy into shipped work stays on your plate.", me: false },
+            { headline: "Agencies run the channel you ask for, whether or not it fits.", body: "They execute tactics without the strategic context. Content ships, emails ship and ads ship, but nobody checks whether the positioning underneath holds up.", me: false },
+            { headline: "I do the strategy and the execution, without a handoff.", body: "The positioning, the website and the content system come from the same person, as one project or ongoing, whichever the work needs.", me: true },
           ].map((col, i) => (
             <div
-              class={`grid grid-rows-subgrid row-span-3 gap-y-3 p-8 sm:p-10 ${i < 2 ? 'border-b md:border-b-0 md:border-r border-divider' : ''}`}
+              class={`grid grid-rows-subgrid row-span-2 gap-y-3 p-8 sm:p-10 ${i < 2 ? 'border-b md:border-b-0 md:border-r border-divider' : ''}`}
               style={col.me ? 'background: rgba(215, 98, 98, 0.07);' : undefined}
             >
-              <p class={`text-xs font-body font-600 uppercase tracking-wider mb-2 ${col.me ? 'text-coral' : 'text-text-secondary'}`}>{col.label}</p>
-              <p class="font-display font-500 text-text-main text-lg leading-snug">{col.headline}</p>
+              <p class="font-display font-600 text-text-main text-lg leading-snug">{col.headline}</p>
               <p class="text-sm text-text-secondary font-body leading-relaxed">{col.body}</p>
             </div>
           ))}
         </div>
       </div>
-
     </section>
 
     <!-- ─── FAQ ───────────────────────────────────────────────────── -->
@@ -212,28 +237,24 @@ import ContactButtons from '../components/ContactButtons.astro';
       <div class="space-y-4">
         {[
           {
-            q: 'How long does an engagement last?',
-            a: 'Scope decides the length. A positioning sprint is shorter than a full foundation build. Some clients keep me on for ongoing execution after the foundation is in place. We agree on scope first, then map that to a timeline.',
+            q: 'How does an ongoing engagement work?',
+            a: 'I join your team one to three days a week, for at least three months. That\'s enough to own the work rather than advise on it, and the three-month floor is there because positioning, a website and a working content system don\'t land in six weeks. We agree the days up front, so you know when I\'m in and what\'s landing.',
           },
           {
-            q: 'How much of your time do we actually get?',
-            a: 'Between one and three days a week, over at least three months. That\'s enough to own the work rather than advise on it, and the three-month floor is there because positioning, a website and a working CRM don\'t land in six weeks. Where you sit in that range depends on how much is getting built at once, and we agree the days up front so you know when I\'m in and what\'s landing.',
+            q: 'Do you work alongside an existing marketing team?',
+            a: 'Yes, and it works well. Marketers do good work with a clear ICP, a positioning foundation and a prioritised roadmap, so I bring that layer and they keep executing, with someone senior answering the questions they shouldn\'t have to answer alone.',
           },
           {
-            q: 'Why not just hire someone full time?',
-            a: 'Hire, if you can find the right person and afford to wait. A senior marketing hire takes three to six months to find, costs salary plus equity, and you\'re making that bet before you know exactly what the role needs to do. Fractional gets senior thinking and hands-on execution running now, for a fraction of the cost. It also makes the eventual hire easier, because the positioning, the systems and the playbooks are documented, so you\'re hiring into a defined role instead of asking a candidate to invent one.',
-          },
-          {
-            q: 'We already have a junior marketer and a designer. Do we need someone more senior?',
-            a: 'Then execution is covered, and what tends to be missing is the direction it runs on. A junior marketer does good work with a clear ICP, a positioning foundation and a prioritised roadmap. Without that layer they\'re guessing at what matters, and the output goes reactive. So I steer rather than replace: they keep executing, with someone senior answering the questions they shouldn\'t have to answer alone. Designers I work alongside. I come into most engagements where there\'s already a designer, and that\'s the setup I prefer, because they take on the time-consuming craft work and their opinions carry real weight in how the thing ends up looking and working.',
+            q: 'What is content engineering?',
+            a: 'It\'s building the systems behind your content instead of writing every piece by hand. The thinking goes into files first: who you sell to, how you position, how you sound. Then pipelines draft from those files, review layers check every draft, and the website runs its own checks. Claude Code, Anthropic\'s coding agent, writes the code, while I direct and review it.',
           },
           {
             q: 'What does it cost?',
-            a: 'Pricing depends on scope. We go through what needs building first, then you get a clear proposal before anything starts.',
+            a: 'Pricing depends on scope. A project gets a clear proposal with a price before anything starts, and ongoing work is billed per day or as a fixed monthly fee.',
           },
           {
-            q: 'Do you work with non-tech companies?',
-            a: 'I focus on B2B tech. The frameworks transfer to other categories, but the depth I bring is specific to technical products and technical buyers.',
+            q: 'Which companies do you work with?',
+            a: 'Tech companies of any size, as long as the product is technical and the buyer is a business. I don\'t work with small local businesses or consumer brands, because the depth I bring is specific to technical products and technical buyers.',
           },
         ].map((item) => (
           <details class="group bg-white rounded-2xl border border-divider shadow-soft overflow-hidden">
