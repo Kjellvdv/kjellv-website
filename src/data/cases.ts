@@ -41,7 +41,7 @@ export const cases: ClientCase[] = [
       'Relaunched the website: migrated off Webflow, rebuilt with Claude, and shipped it without an SEO hit',
       'Grew willow.co to 620 pages in two languages, with automated checks for redirects, schema and translations',
       'Moved the average Google position from 15 to 9 in a year, with clicks steady near 1,000 a month',
-      'Built the customer case study engine: weekly at the start, closer to monthly now',
+      'Built the customer case study engine: a new story every week, nearly fully automated from meeting notes, analytics and emails',
       'Wrote the onboarding email sequence new customers land in',
       'Worked on pricing strategy and the rate card behind it',
       'Produced partner content and conference material',
