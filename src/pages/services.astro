@@ -2,275 +2,66 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Nav from '../components/Nav.astro';
 import Footer from '../components/Footer.astro';
-import ClientLogos from '../components/ClientLogos.astro';
-import ContactCTA from '../components/ContactCTA.astro';
-import ContactButtons from '../components/ContactButtons.astro';
 
-// Freelance B2B marketer for tech companies of any size (Kjell, 2026-11-26).
-// Two paths, mirroring Very Klear: one scoped project, or ongoing at one to
-// three days a week. Replaces the fractional / early-stage page, which now
-// redirects here from /fractional-marketing.
+// A signpost, not a sales page (K2 in the positioning review, 2026-12-01).
+// The offer lives at Very Klear and, later, the content engineering SaaS:
+// two lines and a link each. No tiers, prices or case studies here, because
+// two pages describing the same offer is how the positioning drifted.
+// /fractional-marketing still redirects here (astro.config.mjs).
+
+const paths = [
+  {
+    title: 'Hire Very Klear',
+    body: 'Very Klear is my company for B2B content marketing and product marketing, built as one system in Dutch and English. You work with me, and specialist partners step in for design, platform or photography when a project needs them.',
+    cta: 'Visit veryklear.com',
+    href: 'https://www.veryklear.com',
+  },
+  {
+    title: 'Join the waitlist for the tool',
+    body: 'I\'m building a SaaS for the systems behind content, from positioning files to the pipelines that draft from them. It\'s in development and doesn\'t have a name yet.',
+    cta: 'Email me to join the waitlist',
+    href: 'mailto:kjell@kjellv.com?subject=Waitlist%20for%20the%20content%20engineering%20tool',
+  },
+];
 ---
 
 <BaseLayout
-  title="Freelance B2B marketing for tech companies — Kjell Vandevyvere"
-  description="Freelance B2B marketing for tech companies of any size: positioning, go-to-market strategy and content engineering, as one project or ongoing."
+  title="Work with me — Kjell Vandevyvere"
+  description="Two ways to work with Kjell Vandevyvere: hire Very Klear for B2B content marketing, or join the waitlist for his content engineering tool."
 >
   <Nav currentPath="/services" />
 
   <main>
 
-    <!-- ─── HERO ─────────────────────────────────────────────────── -->
-    <section class="max-w-6xl mx-auto px-6 pt-24 md:pt-32 pb-24 md:pb-28">
-      <div class="max-w-3xl">
+    <section class="max-w-6xl mx-auto px-6 pt-24 md:pt-32 pb-24 md:pb-32">
+      <div class="max-w-3xl mb-14">
         <h1 class="font-display font-600 text-4xl sm:text-5xl lg:text-[3.25rem] wonk leading-[1.05] text-text-main mb-6">
-          <span class="text-coral">Freelance B2B marketing</span> for tech companies.
+          Two ways to <span class="text-coral">work with me</span>.
         </h1>
-        <p class="text-lg text-text-secondary font-body leading-relaxed mb-8 max-w-xl">
-          Positioning, go-to-market strategy and content engineering for tech companies, from a first launch to an established platform. Bring me in for one scoped project, or keep me in the team one to three days a week.
-        </p>
-        <ContactButtons label="Want to talk it through?" />
-      </div>
-    </section>
-
-    <ClientLogos />
-
-    <!-- ─── RECOGNITION ───────────────────────────────────────────── -->
-    <section class="max-w-6xl mx-auto px-6 py-24 md:py-32">
-      <div class="mb-14">
-        <h2 class="font-display font-600 text-3xl sm:text-4xl text-text-main leading-snug">
-          Do you recognise any of these situations?
-        </h2>
-      </div>
-
-      <div class="bg-white rounded-3xl border border-divider shadow-soft p-8 sm:p-10">
-        <ul class="space-y-4">
-          {[
-            'Your marketer or freelancer left, and the work stopped with them',
-            'Your marketing team works hard, but nobody senior steers what it works on',
-            'Your website, your deck and your LinkedIn page each tell a slightly different story',
-            'You launched a product or closed a round, and marketing has to catch up',
-            'Every new piece of content starts from a blank page and takes weeks',
-            'Your team uses AI tools, but nobody set them up to sound like your company',
-          ].map((item) => (
-            <li class="flex items-start gap-3 text-base font-body text-text-main">
-              <span class="w-1.5 h-1.5 rounded-full bg-coral mt-2.5 flex-shrink-0"></span>
-              {item}
-            </li>
-          ))}
-        </ul>
-      </div>
-    </section>
-
-    <!-- ─── TWO WAYS TO WORK ──────────────────────────────────────── -->
-    <section class="max-w-6xl mx-auto px-6 pb-24 md:pb-32">
-      <div class="mb-14">
-        <h2 class="font-display font-600 text-3xl sm:text-4xl text-text-main leading-snug">
-          Work together on one project, or keep me on.
-        </h2>
-      </div>
-
-      <div class="grid md:grid-cols-2 gap-6 md:gap-8">
-        {[
-          { title: 'Start with one project', body: 'One clearly scoped piece of work, like a positioning project, a go-to-market plan or a content system. You judge it on its own, and only then decide whether anything else is worth adding.' },
-          { title: 'Keep me on one to three days a week', body: 'I join your team for at least three months. I start from the strategy, build the systems behind it and do the operational work too, so nothing waits for a handover.' },
-        ].map((item) => (
-          <div class="bg-white rounded-3xl border border-divider shadow-soft p-8 sm:p-10">
-            <p class="font-display font-600 text-xl text-text-main leading-snug mb-3">{item.title}</p>
-            <p class="text-base font-body text-text-secondary leading-relaxed">{item.body}</p>
-          </div>
-        ))}
-      </div>
-    </section>
-
-    <!-- ─── THREE KINDS OF PROJECT ────────────────────────────────── -->
-    <section class="max-w-6xl mx-auto px-6 pb-24 md:pb-32">
-      <div class="mb-14">
-        <h2 class="font-display font-600 text-3xl sm:text-4xl text-text-main leading-snug">
-          Most projects start in one of three places.
-        </h2>
-      </div>
-
-      <div class="grid md:grid-cols-3 gap-6 md:gap-8">
-        {[
-          {
-            title: 'Sharpen your positioning',
-            body: 'Positioning is the foundation, so the messaging, the website and the campaigns all follow from it.',
-            questions: ['Which market does your buyer put you in?', 'Who is your best-fit customer?', 'Why do they pick you over the alternative?'],
-          },
-          {
-            title: 'Choose your go-to-market',
-            body: 'A go-to-market strategy gives the team one focus instead of a little bit of everything.',
-            questions: ['Which channels, and which ones not?', 'A lot of content, or fewer pieces with more depth?', 'What do sales, marketing and product each own?'],
-          },
-          {
-            title: 'Engineer your content',
-            body: 'Content engineering means building the systems behind your content: one source for your positioning and voice, pipelines that draft from it, and checks before anything ships.',
-            questions: ['Can a draft reach review in a day instead of a week?', 'Does every page draw on the same positioning?', 'Could a new marketer publish on-brand in their first week?'],
-          },
-        ].map((item) => (
-          <div class="bg-white rounded-3xl border border-divider shadow-soft p-8 sm:p-10 grid grid-rows-subgrid row-span-3 gap-y-0">
-            <p class="font-display font-600 text-xl text-text-main leading-snug mb-3">{item.title}</p>
-            <p class="text-base font-body text-text-secondary leading-relaxed mb-6">{item.body}</p>
-            <ul class="space-y-3">
-              {item.questions.map((q) => (
-                <li class="flex items-start gap-3 text-sm font-body text-text-main leading-relaxed">
-                  <span class="w-1.5 h-1.5 rounded-full bg-coral mt-2 flex-shrink-0"></span>
-                  {q}
-                </li>
-              ))}
-            </ul>
-          </div>
-        ))}
-      </div>
-    </section>
-
-    <!-- ─── WHO IT'S FOR ──────────────────────────────────────────── -->
-    <section class="max-w-6xl mx-auto px-6 pb-24 md:pb-32">
-      <div class="mb-14">
-        <h2 class="font-display font-600 text-3xl sm:text-4xl text-text-main leading-snug">
-          Who this works for, and who it doesn't.
-        </h2>
-      </div>
-
-      <div class="grid md:grid-cols-2 gap-6 md:gap-8">
-        <div class="rounded-3xl border p-8 sm:p-10" style="background: rgba(138, 155, 118, 0.08); border-color: rgba(138, 155, 118, 0.35);">
-          <p class="font-display font-600 text-xl text-text-main leading-snug mb-5">It fits if you're</p>
-          <ul class="space-y-4">
-            {[
-              'a tech company with a product that\'s live or about to launch',
-              'a B2B business: SaaS, fintech, deeptech, HRtech or infrastructure',
-              'a product technical enough that the marketing falls apart when the writer doesn\'t understand it',
-            ].map((item) => (
-              <li class="flex items-start gap-2.5 text-sm font-body text-text-main leading-relaxed">
-                <span class="text-sage-deep mt-0.5 flex-shrink-0 font-600">&#10003;</span>
-                {item}
-              </li>
-            ))}
-          </ul>
-        </div>
-        <div class="rounded-3xl border p-8 sm:p-10" style="background: rgba(215, 98, 98, 0.07); border-color: rgba(215, 98, 98, 0.3);">
-          <p class="font-display font-600 text-xl text-text-main leading-snug mb-5">It doesn't fit if you're</p>
-          <ul class="space-y-4">
-            {[
-              'a small local business',
-              'a consumer brand or an e-commerce shop',
-              'a company before its first product, with nothing to position yet',
-            ].map((item) => (
-              <li class="flex items-start gap-2.5 text-sm font-body text-text-main leading-relaxed">
-                <span class="text-coral mt-0.5 flex-shrink-0 font-600">&times;</span>
-                {item}
-              </li>
-            ))}
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- ─── CONTENT ENGINEERING ───────────────────────────────────── -->
-    <section class="max-w-6xl mx-auto px-6 pb-24 md:pb-32">
-      <div class="mb-14">
-        <h2 class="font-display font-600 text-3xl sm:text-4xl text-text-main leading-snug">
-          Content engineering keeps every page saying the same thing.
-        </h2>
-        <p class="mt-4 text-text-secondary font-body leading-relaxed">
-          Marketing drifts when the thinking behind it lives in someone's head. That's why I put the thinking in files first, and then build the systems that write from those files.
+        <p class="text-lg text-text-secondary font-body leading-relaxed max-w-xl">
+          If you'd like help with your marketing, or want to try the tool I'm building, these are the two places to go.
         </p>
       </div>
 
-      <div class="flex flex-col gap-6 mb-8">
-        {[
-          { title: 'One source holds the story', body: 'Your ICP, positioning, messaging and voice each live as a file in one brand vault. I put them together from customer interviews in a GTM dashboard I built for my own client work, so nothing downstream gets invented.' },
-          { title: 'Pipelines write from that source', body: 'Blog posts, case studies, social posts and web pages get drafted from those files. Then every draft passes a review agent, a panel of three AI readers modelled on your ideal customers, and me as the final check.' },
-          { title: 'Checks catch the drift', body: 'On the website, automated checks cover redirects, schema and translations, so a site of hundreds of pages stays correct without anyone clicking through every page.' },
-        ].map((item) => (
-          <div class="bg-white rounded-3xl border border-divider shadow-soft p-8 sm:p-10">
-            <p class="font-display font-600 text-xl text-text-main leading-snug mb-3">{item.title}</p>
-            <p class="text-base font-body text-text-secondary leading-relaxed max-w-3xl">{item.body}</p>
-          </div>
+      <div class="grid md:grid-cols-2 gap-6 md:gap-8">
+        {paths.map((p) => (
+          <a
+            href={p.href}
+            class="group flex flex-col bg-white rounded-3xl p-8 sm:p-10 border border-divider shadow-soft hover:border-coral/40 hover:shadow-sm transition-all"
+          >
+            <p class="font-display font-600 text-2xl text-text-main leading-snug mb-3">{p.title}</p>
+            <p class="text-base text-text-secondary font-body leading-relaxed flex-1">{p.body}</p>
+            <p class="mt-8 text-sm font-body font-600 text-text-main group-hover:text-coral transition-colors">
+              {p.cta} &rarr;
+            </p>
+          </a>
         ))}
       </div>
 
-      <p class="text-sm font-body text-text-secondary leading-relaxed">
-        At Willow, that setup runs a 620-page site in two languages. There's more on the AI systems behind it in <a href="/blog/how-i-use-ai-for-b2b-marketing/" class="text-coral font-600 hover:underline">how I use AI for B2B marketing</a>, and on the messaging structure in <a href="/blog/how-to-write-a-messaging-guide/" class="text-coral font-600 hover:underline">how to write a messaging guide</a>.
+      <p class="mt-10 text-sm text-text-secondary font-body leading-relaxed">
+        Planning a talk or a guest lecture? That's on the <a href="/speaking/" class="text-coral font-600 hover:underline">speaking page</a>. Anything else starts with an email to <a href="mailto:kjell@kjellv.com" class="text-coral font-600 hover:underline">kjell@kjellv.com</a>.
       </p>
     </section>
-
-    <!-- ─── COMPARISON ────────────────────────────────────────────── -->
-    <section class="max-w-6xl mx-auto px-6 pb-24 md:pb-32">
-      <div class="mb-14 max-w-2xl">
-        <h2 class="font-display font-600 text-3xl sm:text-4xl text-text-main leading-snug">
-          Why not a strategy consultant or an agency?
-        </h2>
-        <p class="mt-5 text-text-secondary font-body leading-relaxed">
-          The usual options split the job in two. You hire someone to decide what should happen, then someone else to make it happen, and the handover between them is where most of the value leaks out.
-        </p>
-      </div>
-
-      <div class="bg-white rounded-3xl border border-divider shadow-soft overflow-hidden">
-        <div class="grid md:grid-cols-3">
-          {[
-            { headline: "Strategy consultants deliver a deck and leave.", body: "The deck lands with a team that has to work out what to do with it, so turning strategy into shipped work stays on your plate.", me: false },
-            { headline: "Agencies run the channel you ask for, whether or not it fits.", body: "They execute tactics without the strategic context. Content ships, emails ship and ads ship, but nobody checks whether the positioning underneath holds up.", me: false },
-            { headline: "I do the strategy and the execution, without a handoff.", body: "The positioning, the website and the content system come from the same person, as one project or ongoing, whichever the work needs.", me: true },
-          ].map((col, i) => (
-            <div
-              class={`grid grid-rows-subgrid row-span-2 gap-y-3 p-8 sm:p-10 ${i < 2 ? 'border-b md:border-b-0 md:border-r border-divider' : ''}`}
-              style={col.me ? 'background: rgba(215, 98, 98, 0.07);' : undefined}
-            >
-              <p class="font-display font-600 text-text-main text-lg leading-snug">{col.headline}</p>
-              <p class="text-sm text-text-secondary font-body leading-relaxed">{col.body}</p>
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
-
-    <!-- ─── FAQ ───────────────────────────────────────────────────── -->
-    <section class="max-w-6xl mx-auto px-6 pb-24 md:pb-32">
-      <div class="mb-14 max-w-2xl">
-        <h2 class="font-display font-600 text-3xl sm:text-4xl text-text-main leading-snug">
-          Common questions
-        </h2>
-      </div>
-
-      <div class="space-y-4">
-        {[
-          {
-            q: 'How does an ongoing engagement work?',
-            a: 'I join your team one to three days a week, for at least three months. That\'s enough to own the work rather than advise on it, and the three-month floor is there because positioning, a website and a working content system don\'t land in six weeks. We agree the days up front, so you know when I\'m in and what\'s landing.',
-          },
-          {
-            q: 'Do you work alongside an existing marketing team?',
-            a: 'Yes, and it works well. Marketers do good work with a clear ICP, a positioning foundation and a prioritised roadmap, so I bring that layer and they keep executing, with someone senior answering the questions they shouldn\'t have to answer alone.',
-          },
-          {
-            q: 'What is content engineering?',
-            a: 'It\'s building the systems behind your content instead of writing every piece by hand. The thinking goes into files first: who you sell to, how you position, how you sound. Then pipelines draft from those files, review layers check every draft, and the website runs its own checks. Claude Code, Anthropic\'s coding agent, writes the code, while I direct and review it.',
-          },
-          {
-            q: 'What does it cost?',
-            a: 'Pricing depends on scope. A project gets a clear proposal with a price before anything starts, and ongoing work is billed per day or as a fixed monthly fee.',
-          },
-          {
-            q: 'Which companies do you work with?',
-            a: 'Tech companies of any size, as long as the product is technical and the buyer is a business. I don\'t work with small local businesses or consumer brands, because the depth I bring is specific to technical products and technical buyers.',
-          },
-        ].map((item) => (
-          <details class="group bg-white rounded-2xl border border-divider shadow-soft overflow-hidden">
-            <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer list-none">
-              <span class="font-display font-500 text-text-main text-base">{item.q}</span>
-              <span class="text-coral font-display font-600 text-xl group-open:rotate-45 transition-transform flex-shrink-0">+</span>
-            </summary>
-            <div class="px-6 pb-5 -mt-1">
-              <p class="text-sm font-body text-text-secondary leading-relaxed">{item.a}</p>
-            </div>
-          </details>
-        ))}
-      </div>
-    </section>
-
-    <ContactCTA />
 
   </main>
 

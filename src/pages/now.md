@@ -1,10 +1,10 @@
 ---
 layout: ../layouts/Page.astro
-title: "About Kjell Vandevyvere"
-description: "What I'm working on at the moment, how I got here, and an archive of everything I was doing before that."
+title: "Now"
+description: "What I'm working on at the moment, and an archive of everything I was doing before that."
 ---
 
-([Read about my background](#background))
+(My background is on the [About page](/about/).)
 
 ## Recent activities
 
@@ -16,21 +16,7 @@ On a professional basis, things are going pretty well with commitments across Wi
 
 Next to this, I’ve bought a new domain for a new project that might actually be worth the effort. I haven’t started yet but hope to get an mvp ready soon.
 
-Finally, I’ve developed an online boardgame names [Hexking](http://hexking.vercel.app). Give it a go. Drop me a message on [LinkedIn](https://www.linkedin.com/in/kjellvandevyvere/) if you have feedback!
-
-<span id="background"></span>
-
-## What’s Kjell’s background?
-
-Born and raised in Belgium, matured all over the globe. I’ve lived in Spain, the UK, Bolivia and Peru. I also spent a brief period in Uganda.
-
-I’ve always wanted to have my own business and become a freelancer, probably since reading the 4-Hour Workweek or so. But I was scared of taking the leap and finding excuses not to. But at the height of Covid-19, I lost my job and there was no way I’d find another good-paying job in Bolivia at that time. So I had to take the leap. And still, I didn’t…
-
-In 2020 and most of 2021, I did some odd writing gigs. But I mainly focused on building a small audience on Twitter, making a podcast and creating writing guides.
-
-Somehow it was a loss of time and somehow it wasn’t. I learned lots. And I made many friends and connections I still benefit from.
-
-Then in October 2021, I moved back to Belgium and finally made the call. I became a full-time freelancer. You can read more about my story [here](/blog/short-bio/).
+Finally, I’ve developed an online board game named [Hexking](http://hexking.vercel.app). Give it a go. Drop me a message on [LinkedIn](https://www.linkedin.com/in/kjellvandevyvere/) if you have feedback!
 
 ## Archive
 
@@ -64,11 +50,11 @@ In terms of sports, let’s not talk about it.
 
 Give [www.heywill.ai](http://heywill.ai) a go while you’re here. OK?
 
-### *17 April 202*5
+### 17 April 2025
 
 I started the year with lots of ambitious ideas, as it usually goes. In January, I exercised almost daily. In February, I didn’t drink any alcohol. In March, I already stopped with my monthly challenges. With two kids and professional deadlines, it just didn’t work anymore.
 
-Professionaly, it’s been super exciting with the launch of [Will](http://www.heywill.ai), Willow’s AI Agent for LinkedIn. We presented him first at SuperNova, a tech festival in Antwerp. And we then launched Will for the big public on [Product Hunt](https://www.producthunt.com/posts/will-manages-your-social-media).
+Professionally, it’s been super exciting with the launch of [Will](http://www.heywill.ai), Willow’s AI Agent for LinkedIn. We presented him first at SuperNova, a tech festival in Antwerp. And we then launched Will for the big public on [Product Hunt](https://www.producthunt.com/posts/will-manages-your-social-media).
 
 Otherwise, I’ve just not had the time for side projects even though I was very ambitious there at the start of the year. I can barely keep up with the ten newsletters I’m subscribed to. Ok, I have 200+ unread ones.
 

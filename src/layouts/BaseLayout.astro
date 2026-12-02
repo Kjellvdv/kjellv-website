@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import { rybbit, analyticsOn } from '../data/analytics';
 
 export interface Props {
   title: string;
@@ -13,7 +14,7 @@ export interface Props {
 
 const {
   title,
-  description = 'Freelance B2B marketer for tech companies. Positioning, go-to-market strategy and content engineering, by one person who understands the product.',
+  description = 'Kjell Vandevyvere, a B2B marketer from Ypres who builds the systems behind content. Writing on AI-native marketing, talks and side projects.',
   ogTitle,
   ogDescription,
   ogType = 'website',
@@ -123,6 +124,7 @@ const canonical = canonicalUrl ?? new URL(path, Astro.site).href;
         }
       }
     </style>
+    {analyticsOn && <script src={`${rybbit.host}/api/script.js`} data-site-id={rybbit.siteId} defer></script>}
   </head>
   <body class="text-text-main font-body">
     <slot />

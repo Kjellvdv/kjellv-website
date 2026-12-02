@@ -2,8 +2,9 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Nav from '../components/Nav.astro';
 import Footer from '../components/Footer.astro';
+import { analyticsOn } from '../data/analytics';
 
-const lastUpdated = '23 April 2026';
+const lastUpdated = '2 December 2026';
 ---
 
 <BaseLayout
@@ -39,12 +40,19 @@ const lastUpdated = '23 April 2026';
       </p>
 
       <h2>What this site collects</h2>
+      {analyticsOn ? (
+        <p>
+          This website counts visits with Rybbit, a cookieless analytics tool. It records which pages get read, roughly where visitors come from and which device they use, without cookies, without building a profile of you and without following you to other sites.
+          There are no tracking pixels, advertising networks or other behavioural trackers, no cookies of the site's own, and no account system.
+        </p>
+      ) : (
+        <p>
+          This website does not use analytics, tracking pixels, advertising networks, or any third-party behavioural trackers.
+          It does not store cookies of its own. No account system exists. You can read every page without leaving a trace beyond your hosting provider's standard server logs.
+        </p>
+      )}
       <p>
-        This website does not use analytics, tracking pixels, advertising networks, or any third-party behavioural trackers.
-        It does not store cookies of its own. No account system exists. You can read every page without leaving a trace beyond your hosting provider's standard server logs.
-      </p>
-      <p>
-        The only data I receive directly through this site is what you choose to send me: an email, a booking request, or a reply to a post.
+        The only data I receive directly through this site is what you choose to send me: an email or a reply to a post.
       </p>
 
       <h2>When you contact me</h2>
@@ -60,17 +68,18 @@ const lastUpdated = '23 April 2026';
 
       <h2>How long I keep it</h2>
       <p>
-        Emails are kept as long as the conversation is useful or until you ask me to delete them. Booking records are kept for the duration of the engagement plus the period required by Belgian tax and accounting law (typically seven years). If you ask me to delete non-legally-required data, I will.
+        Emails are kept as long as the conversation is useful or until you ask me to delete them. If you ask me to delete non-legally-required data, I will.
       </p>
 
       <h2>Third-party services</h2>
       <p>
-        The site loads a small number of external resources. None of them are used for tracking:
+        The site loads a small number of external resources. None of them track you across sites:
       </p>
       <ul>
-        <li><strong>Google Fonts</strong> — fonts are served from <code>fonts.googleapis.com</code>. Google may log the IP address involved in the request. No cookies are set.</li>
-        <li><strong>LinkedIn</strong> — linked to, never embedded. Nothing loads from LinkedIn unless you click through to it.</li>
-        <li><strong>Hosting provider</strong> — standard server logs (IP address, user agent, request path) are retained by the host for operational and security purposes.</li>
+        <li><strong>Google Fonts:</strong> fonts are served from <code>fonts.googleapis.com</code>. Google may log the IP address involved in the request. No cookies are set.</li>
+        {analyticsOn && <li><strong>Rybbit:</strong> cookieless visit counts, as described above. No cookies are set and no personal profile is built.</li>}
+        <li><strong>LinkedIn:</strong> linked to, never embedded. Nothing loads from LinkedIn unless you click through to it.</li>
+        <li><strong>Hosting provider:</strong> standard server logs (IP address, user agent, request path) are retained by the host for operational and security purposes.</li>
       </ul>
 
       <h2>Cookies</h2>

@@ -3,11 +3,10 @@ const { currentPath = '' } = Astro.props;
 
 // `match` is a path prefix, so /work also lights up /work/zygo/.
 const links = [
-  { href: '/services/', label: 'Services', match: '/services' },
-  { href: '/work/', label: 'Work', match: '/work' },
-  { href: '/speaking/', label: 'Speaking', match: '/speaking' },
   { href: '/blog/', label: 'Articles', match: '/blog' },
-  { href: '/now/#background', label: 'About', match: '/now' },
+  { href: '/speaking/', label: 'Speaking', match: '/speaking' },
+  { href: '/about/', label: 'About', match: '/about' },
+  { href: '/now/', label: 'Now', match: '/now' },
 ];
 ---
 
@@ -82,10 +81,10 @@ const links = [
       </li>
       <li class="pt-5 lg:pt-0">
         <a
-          href="mailto:kjell@kjellv.com"
+          href="/services/"
           class="block text-center whitespace-nowrap bg-text-main text-white text-sm font-body font-600 px-5 py-3 lg:py-2 rounded-full hover:bg-coral transition-colors"
         >
-          Get in touch
+          Work with me
         </a>
       </li>
     </ul>
@@ -104,8 +103,8 @@ const links = [
 
     toggle.addEventListener('click', () => setOpen(!isOpen()));
 
-    // Close after choosing a link. Matters for the same-page /now/#background
-    // case, where following the link doesn't reload the page.
+    // Close after choosing a link. Matters for same-page anchor links, where
+    // following the link doesn't reload the page.
     menu.addEventListener('click', (e) => {
       if ((e.target as Element).closest('a')) setOpen(false);
     });

@@ -52,7 +52,7 @@ Here are two patterns that deserve a closer look:
 
 Listen to yourself on three sales conversations in a row. If your pitch is different each time, there are two potential explanations. You're either very good at adapting the pitch to the challenges of the person in front of you or you don't really know what you're selling and who you're selling it to, so you keep changing the story. 
 
-A sharp ICP gives you a stronger understanding of the challengers and puts you in the first category.
+A sharp ICP gives you a stronger understanding of the challenges and puts you in the first category.
 
 ## How to fix your ICP without starting over
 

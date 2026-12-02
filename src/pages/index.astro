@@ -3,10 +3,13 @@ import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Nav from '../components/Nav.astro';
 import Footer from '../components/Footer.astro';
-import ClientLogos from '../components/ClientLogos.astro';
 import ContactCTA from '../components/ContactCTA.astro';
 import BlogCard from '../components/BlogCard.astro';
 
+// Personal site with a professional touch (K1 in the positioning review,
+// 2026-12-01): no job-title headline, and it doesn't sell. The offer lives at
+// Very Klear; "Work with me" goes to the /services signpost. Bio facts come
+// only from facts_for_bios in the vault's gtm/messaging.yml.
 
 const latestPosts = (await getCollection('blog', ({ data }) => data.status === 'published'))
   .sort((a, b) => {
@@ -16,31 +19,40 @@ const latestPosts = (await getCollection('blog', ({ data }) => data.status === '
   })
   .slice(0, 2);
 
-const doing = [
+const workingOn = [
   {
-    label: 'Freelance B2B marketing',
+    title: 'Running Very Klear',
+    body: 'B2B content marketing and product marketing, built as one system, in Dutch for Flanders and in English for international clients.',
+    cta: 'Visit veryklear.com',
+    href: 'https://www.veryklear.com',
+  },
+  {
+    title: 'Building a content engineering tool',
+    body: 'A SaaS for the systems behind content, from the positioning files to the pipelines that draft from them. I\'m building it alongside the client work.',
+    cta: 'More on the tool',
     href: '/services/',
-    body: 'Positioning, go-to-market strategy and content engineering, as one scoped project or one to three days a week in your team.',
-    cta: 'How I can help',
   },
   {
-    label: 'Speaking and lecturing',
-    href: '/speaking/',
-    body: 'Talks, workshops, guest lectures and moderation, mostly on real startup stories and what AI actually changes in day-to-day marketing work.',
-    cta: 'Topics and formats',
+    title: 'Leading marketing at Willow and ZYGO',
+    body: 'As freelance marketing lead at Willow, I rebuilt willow.co into a 620-page site in two languages and write a customer story every week. At ZYGO, I built the go-to-market from scratch.',
+    cta: 'Read the case studies',
+    href: '/work/',
   },
-  {
-    label: 'Writing',
-    href: '/blog/',
-    body: 'Marketing, the craft of writing, AI, and the occasional personal detour. All my writing experiments going back to 2020.',
-    cta: 'Read the articles',
-  },
+];
+
+// K14: primary projects first, then secondary, then the archived ones.
+const projects = [
+  { name: 'VC Rater', href: 'https://vcrater.com', body: 'A fund matcher that helps founders find the right investors.', archived: false },
+  { name: 'The Copy Galaxy', href: 'https://thecopygalaxy.com', body: 'A public swipe file of web design patterns.', archived: false },
+  { name: 'Hexking', href: 'https://hexking.vercel.app', body: 'An online board game I built for the fun of it.', archived: false },
+  { name: 'Coffee & Pens', href: 'https://coffeeandpens.com', body: 'A podcast and site about writing, and my biggest side project of 2021.', archived: true },
+  { name: 'TopThreeGuide', href: 'https://topthreeguide.com', body: 'My first SEO project, a habits and productivity guide whose traffic held for years after the last post.', archived: true },
 ];
 ---
 
 <BaseLayout
-  title="Kjell Vandevyvere — freelance B2B marketer for tech companies"
-  description="Freelance B2B marketer for tech companies: positioning, go-to-market strategy and content engineering, plus talks and writing on AI-native marketing."
+  title="Kjell Vandevyvere — B2B marketer from Ypres"
+  description="Kjell Vandevyvere is a B2B marketer from Ypres who builds the systems behind content. Founder of Very Klear, writer, speaker and maker of side projects."
 >
   <Nav currentPath="/" />
 
@@ -50,10 +62,10 @@ const doing = [
     <section class="max-w-6xl mx-auto px-6 pt-24 md:pt-32 pb-20 md:pb-28">
       <div class="max-w-3xl">
         <h1 class="font-display font-600 text-4xl sm:text-5xl lg:text-[3.25rem] wonk leading-[1.05] text-text-main mb-6">
-          I'm a <span class="text-coral">freelance B2B marketer</span> for tech companies.
+          Hi, I'm <span class="text-coral">Kjell</span>.
         </h1>
         <p class="text-lg text-text-secondary font-body leading-relaxed mb-8 max-w-xl">
-          Seven years in B2B marketing, from launching ZYGO's go-to-market to running a 620-page site in two languages at Willow. I take on positioning, go-to-market strategy and content engineering, which means building the systems that draft, check and publish your content. I also speak and write about AI-native marketing.
+          I'm a B2B marketer from Ypres, Belgium, and I build the systems behind content: positioning and voice written down in files, AI pipelines that draft from those files, and my own check on every piece before it ships. I run Very Klear, and I write and speak about what AI actually changes in marketing work.
         </p>
         <div class="flex flex-col sm:flex-row items-start sm:items-center gap-6">
           <a
@@ -62,126 +74,34 @@ const doing = [
           >
             Work with me &rarr;
           </a>
-          <a href="/blog/" class="text-sm text-text-secondary hover:text-text-main transition-colors font-body">
-            Read the articles &rarr;
+          <a href="/blog/how-i-use-ai-for-b2b-marketing/" class="text-sm text-text-secondary hover:text-text-main transition-colors font-body">
+            See how the setup works &rarr;
           </a>
         </div>
       </div>
     </section>
 
-    <ClientLogos />
+    <!-- ─── WHAT I'M WORKING ON ───────────────────────────────────── -->
+    <section class="max-w-6xl mx-auto px-6 pb-24 md:pb-32">
+      <div class="mb-12">
+        <h2 class="font-display font-600 text-3xl sm:text-4xl text-text-main leading-snug">
+          What I'm working on right now
+        </h2>
+      </div>
 
-
-    <!-- ─── WHAT I DO ─────────────────────────────────────────────── -->
-    <section class="max-w-6xl mx-auto px-6 py-24 md:py-32">
       <div class="grid md:grid-cols-3 gap-6 md:gap-8">
-        {doing.map((item) => (
+        {workingOn.map((item) => (
           <a
             href={item.href}
             class="group flex flex-col bg-white rounded-3xl p-8 sm:p-10 border border-divider shadow-soft hover:border-coral/40 hover:shadow-sm transition-all"
           >
-            <p class="text-xs font-body font-600 uppercase tracking-wider text-coral mb-5">
-              {item.label}
-            </p>
-            <p class="text-sm text-text-secondary font-body leading-relaxed flex-1">
-              {item.body}
-            </p>
+            <p class="font-display font-600 text-xl text-text-main leading-snug mb-3">{item.title}</p>
+            <p class="text-sm text-text-secondary font-body leading-relaxed flex-1">{item.body}</p>
             <p class="mt-6 text-sm font-body font-600 text-text-main group-hover:text-coral transition-colors">
               {item.cta} &rarr;
             </p>
           </a>
         ))}
-      </div>
-    </section>
-
-    <!-- ─── TESTIMONIALS ──────────────────────────────────────────── -->
-    <section class="max-w-6xl mx-auto px-6 pb-24 md:pb-32">
-      <div class="mb-12">
-        <h2 class="font-display font-600 text-3xl sm:text-4xl text-text-main leading-snug">
-          From people I've worked with
-        </h2>
-      </div>
-
-      <div class="grid sm:grid-cols-2 gap-6 md:gap-8">
-        <div class="bg-white rounded-3xl border border-divider shadow-soft p-9">
-          <p class="font-body text-text-main text-base leading-relaxed mb-8">
-            "Instead of just meeting my requirements, he went above and beyond &mdash; challenging my thinking, sharpening it, and guiding me on best practices. His work always exceeded my expectations. I could be at peace about not having to edit anything before publishing."
-          </p>
-          <div class="flex items-center gap-3">
-            <div class="w-10 h-10 bg-coral/10 rounded-full flex items-center justify-center flex-shrink-0">
-              <span class="font-display font-500 text-coral text-sm">RC</span>
-            </div>
-            <div>
-              <p class="font-display font-500 text-text-main text-sm">Rahul Chawra</p>
-              <p class="text-text-secondary font-body text-xs">Founder, Decode Strategy Labs · previously Brand Lead at Aspire</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="bg-white rounded-3xl border border-divider shadow-soft p-9">
-          <p class="font-body text-text-main text-base leading-relaxed mb-8">
-            "Kjell is extremely efficient, low-ego, and very much 'get it done' rather than 9-to-5. What makes him stand out is the real impact he brought to sales. On behalf of the entire sales team at Willow, I can confidently say he is one of those rare marketers who genuinely drives sales results."
-          </p>
-          <div class="flex items-center gap-3">
-            <div class="w-10 h-10 bg-coral/10 rounded-full flex items-center justify-center flex-shrink-0">
-              <span class="font-display font-500 text-coral text-sm">BS</span>
-            </div>
-            <div>
-              <p class="font-display font-500 text-text-main text-sm">Brent Schepers</p>
-              <p class="text-text-secondary font-body text-xs">Account Executive at Willow</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ─── ABOUT ─────────────────────────────────────────────────── -->
-    <section class="max-w-6xl mx-auto px-6 pb-24 md:pb-32">
-      <div class="rounded-3xl p-10 sm:p-14 bg-bg-secondary">
-        <div class="grid md:grid-cols-[1fr_280px] lg:grid-cols-[1fr_320px] gap-10 lg:gap-14 items-end">
-          <div class="max-w-2xl">
-            <h2 class="font-display font-600 text-3xl sm:text-4xl text-text-main mb-6 leading-snug">
-              About Kjell
-            </h2>
-            <div class="space-y-4 text-text-secondary font-body leading-relaxed">
-              <p>
-                I'm a B2B marketer who's spent the past seven years building content systems, positioning decks, and marketing foundations for companies like ZYGO, Willow, Aspire App, and ONAH HR, and writing for fintech scale-ups like Airwallex, Soldo, and Mercury, enterprise tech (SOFICO), crowdfunding platforms (Winwinner, The Harbour), taxtech (Accountable), cybersecurity, and venture firms (Latitud).
-              </p>
-              <p>
-                Sometimes launching from the ground up, sometimes reigniting what had gone stale. Different categories, same gap: not enough marketing hands, or not the right person to bridge the product and the message.
-              </p>
-              <p>
-                I started in content and SEO, moved through CRO and product marketing, and spent the last few years on both ends of the maturity spectrum: the 0-to-1 problem for early-stage companies, and the product marketing problem for scale-ups that have outgrown their initial positioning.
-              </p>
-              <p>
-                I take on a small number of engagements at a time, close enough to the work to actually know what's going on.
-              </p>
-            </div>
-            <div class="mt-8 flex items-center gap-6">
-              <a
-                href="https://linkedin.com/in/kjellvandevyvere"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="text-sm text-coral hover:underline font-body"
-              >
-                Connect on LinkedIn &rarr;
-              </a>
-              <a href="/blog/" class="text-sm text-text-secondary hover:text-text-main transition-colors font-body">
-                Read the articles &rarr;
-              </a>
-            </div>
-          </div>
-          <div class="md:order-last">
-            <img
-              src="/kjell.jpg"
-              alt="Kjell Vandevyvere"
-              class="w-full max-w-[320px] aspect-[4/5] object-cover rounded-3xl mx-auto md:mx-0"
-              loading="lazy"
-              width="640"
-              height="800"
-            />
-          </div>
-        </div>
       </div>
     </section>
 
@@ -192,6 +112,9 @@ const doing = [
           <h2 class="font-display font-600 text-3xl sm:text-4xl text-text-main leading-snug">
             Recent writing
           </h2>
+          <p class="mt-4 text-text-secondary font-body leading-relaxed">
+            I write about content systems and AI in the work, positioning and messaging, and the craft of writing, with the occasional personal detour.
+          </p>
         </div>
         <a href="/blog/" class="text-sm text-coral hover:underline font-body font-600">
           All articles &rarr;
@@ -211,7 +134,102 @@ const doing = [
       </div>
     </section>
 
-    <ContactCTA />
+    <!-- ─── SPEAKING ──────────────────────────────────────────────── -->
+    <section class="max-w-6xl mx-auto px-6 pb-24 md:pb-32">
+      <div class="bg-white rounded-3xl border border-divider shadow-soft p-8 sm:p-10 md:flex md:items-center md:justify-between gap-10">
+        <div class="max-w-2xl">
+          <h2 class="font-display font-600 text-2xl sm:text-3xl text-text-main leading-snug mb-3">
+            I speak about what AI changes in marketing work.
+          </h2>
+          <p class="text-text-secondary font-body leading-relaxed">
+            Also about positioning, and about content a small team can actually keep up with. That works as a talk, a workshop, a guest lecture or a panel I moderate.
+          </p>
+        </div>
+        <a href="/speaking/" class="mt-6 md:mt-0 inline-block flex-shrink-0 text-sm font-body font-600 text-coral hover:underline">
+          Topics and formats &rarr;
+        </a>
+      </div>
+    </section>
+
+    <!-- ─── SIDE PROJECTS ─────────────────────────────────────────── -->
+    <section class="max-w-6xl mx-auto px-6 pb-24 md:pb-32">
+      <div class="mb-12">
+        <h2 class="font-display font-600 text-3xl sm:text-4xl text-text-main leading-snug">
+          Side projects
+        </h2>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+        {projects.map((p) => (
+          <a
+            href={p.href}
+            target="_blank"
+            rel="noopener noreferrer"
+            class={`group flex flex-col rounded-3xl p-8 border border-divider transition-all ${p.archived ? 'bg-bg-secondary' : 'bg-white shadow-soft hover:border-coral/40 hover:shadow-sm'}`}
+          >
+            <p class="flex items-center gap-3 font-display font-600 text-xl text-text-main leading-snug mb-3">
+              {p.name}
+              {p.archived && (
+                <span class="text-xs font-body font-500 text-text-secondary border border-divider rounded-full px-2.5 py-0.5">archived</span>
+              )}
+            </p>
+            <p class="text-sm text-text-secondary font-body leading-relaxed flex-1">{p.body}</p>
+            <p class="mt-6 text-sm font-body font-600 text-text-main group-hover:text-coral transition-colors">
+              {p.href.replace('https://', '')} &rarr;
+            </p>
+          </a>
+        ))}
+      </div>
+    </section>
+
+    <!-- ─── ABOUT ─────────────────────────────────────────────────── -->
+    <section class="max-w-6xl mx-auto px-6 pb-24 md:pb-32">
+      <div class="rounded-3xl p-10 sm:p-14 bg-bg-secondary">
+        <div class="grid md:grid-cols-[1fr_280px] lg:grid-cols-[1fr_320px] gap-10 lg:gap-14 items-end">
+          <div class="max-w-2xl">
+            <h2 class="font-display font-600 text-3xl sm:text-4xl text-text-main mb-6 leading-snug">
+              About Kjell
+            </h2>
+            <div class="space-y-4 text-text-secondary font-body leading-relaxed">
+              <p>
+                I've freelanced since 2019 and worked full-time for myself since 2021. Before Willow and ZYGO, I worked with SOFICO, Aspire and ONAH, and I wrote for Airwallex, Mercury, Soldo and Accountable, among others.
+              </p>
+              <p>
+                I started in content and SEO, moved through CRO and product marketing, and spent the last few years on both ends of the maturity spectrum: the 0-to-1 problem for early-stage companies, and the product marketing problem for scale-ups that have outgrown their initial positioning.
+              </p>
+            </div>
+            <div class="mt-8 flex items-center gap-6">
+              <a href="/about/" class="text-sm text-coral hover:underline font-body font-600">
+                More about me &rarr;
+              </a>
+              <a
+                href="https://linkedin.com/in/kjellvandevyvere"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-sm text-text-secondary hover:text-text-main transition-colors font-body"
+              >
+                Connect on LinkedIn &rarr;
+              </a>
+            </div>
+          </div>
+          <div class="md:order-last">
+            <img
+              src="/kjell.jpg"
+              alt="Kjell Vandevyvere"
+              class="w-full max-w-[320px] aspect-[4/5] object-cover rounded-3xl mx-auto md:mx-0"
+              loading="lazy"
+              width="640"
+              height="800"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <ContactCTA
+      heading="Say hello."
+      body="Questions about a post, a talk you're planning or a project you'd like help with: email is the quickest way to reach me."
+    />
 
   </main>
 
