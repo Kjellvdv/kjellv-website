@@ -1,6 +1,5 @@
 ---
 import '../styles/global.css';
-import { rybbit, analyticsOn } from '../data/analytics';
 
 export interface Props {
   title: string;
@@ -124,7 +123,6 @@ const canonical = canonicalUrl ?? new URL(path, Astro.site).href;
         }
       }
     </style>
-    {analyticsOn && <script src={`${rybbit.host}/api/script.js`} data-site-id={rybbit.siteId} defer></script>}
   </head>
   <body class="text-text-main font-body">
     <slot />

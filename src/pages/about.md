@@ -8,7 +8,7 @@ I'm a B2B marketer from Ypres, Belgium, and the founder of [Very Klear](https://
 
 ## What I do now
 
-At Very Klear, I run content marketing for B2B companies as one system: it starts from positioning, AI drafts from it, and I check every piece before it goes out ([here's how that setup works](/blog/how-i-use-ai-for-b2b-marketing/)). I also lead marketing at [Willow](https://www.willow.co), where I rebuilt willow.co into a 620-page site in two languages and write a customer story every week. And at ZYGO, I built the go-to-market from scratch, with the new website live the day before the seed announcement.
+At Very Klear, I run content marketing for B2B companies as one system: it starts from positioning, AI drafts from it, and I check every piece before it goes out ([here's how that setup works](/blog/how-i-use-ai-for-b2b-marketing/)). I also lead marketing at [Willow](https://www.willow.co), where I rebuilt willow.co into a 620-page site in two languages and write a customer story every week.
 
 Next to that, I [write](/blog/) about what AI changes in marketing work and about the craft of writing, and I'm building a content engineering tool. What I'm up to this month is on the [Now page](/now/).
 
