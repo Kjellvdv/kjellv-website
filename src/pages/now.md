@@ -18,7 +18,7 @@ A few months ago, I returned to the gym and started playing football again. My b
 
 Professionally, things are changing too. Two client projects, SOFICO and ZYGO, wrapped up in the second half of this year, so I'm looking for something new. And this might be the biggest change ahead.
 
-I'm still considering options, like something full-time, or something similar, or more of an agency approach.
+I'm still considering options, like something full-time, something similar to what I've been doing, or more of an agency approach.
 
 One of the things that grabs my attention is content engineering. Over the past year, I've built a lot of systems around content: positioning and voice written down in files, AI pipelines that draft from them, and checks that catch what drifts.
 
