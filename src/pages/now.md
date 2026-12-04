@@ -10,21 +10,27 @@ description: "What I'm working on at the moment, and an archive of everything I 
 
 *Last update:* 4 December 2026
 
-Back in January, my wife told me about nine-year cycles closing and new ones opening. I called it BS and joked that this would be the year we'd separate. We're still together, but I'll admit the rest of her theory held up. (Don't tell her.)
+Back in January, my wife told me about nine-year cycles, with the old one closing in 2025 and a new one opening this year. I called it BS and joked that this would be the year we'd separate. We're still together, but I'll admit the rest of her theory held up in a way.
 
-First, the house. We had to find a new place this year, in a rental market that's brutal right now. Rents are so high that buying starts to look smarter, but buying comes with its own complications, so the search hung over us for months. We've finally found something, though, and it feels good to have that behind us.
+First proof: we had to find a new place this year, in a rental market that's brutal right now. Rents are so high and there's so little on offer that we considered buying, but buying comes with its own complications, like high interest rates, so that search hung over us for months. We've now finally found something, though, and it feels good to have that behind us.
 
-With some headspace back, I've returned to the gym and started playing football again. My body isn't entirely on board yet, and a few minor issues keep reminding me of that. Still, my last sports update (September 2025) read "let's not talk about it", so this counts as progress.
+A few months ago, I returned to the gym and started playing football again. My body isn't entirely on board yet, as a few minor issues keep popping up during football. But the gym's been going well, and muscle memory fortunately doesn't seem to be a myth.
 
-Professionally, things are changing too. Two client projects, SOFICO and ZYGO, wrapped up in the second half of this year, so I'm looking for something new. And I know which direction I want to go. Over the past year, I've built a lot of systems around content: positioning and voice written down in files, AI pipelines that draft from them, and checks that catch what drifts. At Willow, that's how I keep a 620-page site in two languages consistent and publish a new customer story every week. That's content engineering, and it's what I want to keep building on, through client work, the tool I'm working on and more writing here. Ideally, it becomes what people know me for.
+Professionally, things are changing too. Two client projects, SOFICO and ZYGO, wrapped up in the second half of this year, so I'm looking for something new. And this might be the biggest change ahead.
 
-Financially, it was a good year, just not as good as last year. I'd expected that, but the last quarter wasn't fantastic either, so getting back on track is next year's challenge. Still, I trust my skills, and mostly I just have to start showing up more. Hopefully that leads somewhere.
+I'm still considering options, like something full-time, or something similar, or more of an agency approach.
 
-In January, I was toying with the idea of turning my Obsidian notes into a personal knowledge agent. It went a lot further than that. Obsidian is still my second brain, but I've built an entire marketing system around it, and it's become much more than a place where information sits. Looking back at all the AI automations and setups I've built this year, I'm a bit amazed myself.
+One of the things that grabs my attention is content engineering. Over the past year, I've built a lot of systems around content: positioning and voice written down in files, AI pipelines that draft from them, and checks that catch what drifts.
+
+Financially, it was also a fine year, just not as good as last year. I'd expected that, but the last quarter wasn't fantastic, so getting back on track is high on next year's priority list. Still, I trust my skills, and mostly I just have to start showing up more.
+
+Finally, some updates on my January thoughts.
+
+I was toying with the idea of turning my Obsidian notes into a personal knowledge agent. It went a lot further than that. Obsidian is still my second brain, but I've built an entire marketing and goal tracking system around it. Looking back at all the AI automations, tools and setups I've built this year, I'm a bit amazed myself.
+
+One of the tools I've made is [VC Rater](https://vcrater.com/). It's a fund matcher that helps founders find the right investors. I just made it public and free to use. I'd put too much work into it to just archive it. So it stays live as a side project, and we'll see where it goes. If you're raising, give it a go, and drop me a message on [LinkedIn](https://www.linkedin.com/in/kjellvandevyvere/) with feedback.
 
 As for the 48 books I planned to read this year: if I get to 10, I'll call it an achievement.
-
-Finally, I've made [VC Rater](https://vcrater.com) public. It's a fund matcher that helps founders find the right investors, and I'd put too much work into it to just archive it. So it stays live as a side project, and we'll see where it goes. If you're raising, give it a go, and drop me a message on [LinkedIn](https://www.linkedin.com/in/kjellvandevyvere/) with feedback.
 
 ## Archive
 
