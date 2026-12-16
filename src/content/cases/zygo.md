@@ -8,7 +8,8 @@ numbers:
     label: "LinkedIn impressions in those same 14 weeks"
   - value: "2,261"
     label: "website sessions from April to late June 2026"
-status: published
+# Hidden on Kjell's call, 2026-12-16: drafts don't build in production.
+status: draft
 published_at: 2026-09-11
 ---
 
