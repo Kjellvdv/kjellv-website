@@ -22,6 +22,9 @@ export interface ClientCase {
   updated: string;
   what: string;
   did: string[];
+  // false keeps the case off the /work list while its page stays reachable
+  // by link. Defaults to listed.
+  listed?: boolean;
 }
 
 export const cases: ClientCase[] = [
@@ -49,6 +52,9 @@ export const cases: ClientCase[] = [
   },
   {
     slug: 'zygo',
+    // Off the list since Kjell left ZYGO (2026-12-16); the page stays up by
+    // link, and the case now also lives at veryklear.com/en/case-studies/zygo.
+    listed: false,
     name: 'ZYGO',
     logo: '/logos/zygo.png',
     logoClass: 'h-7',

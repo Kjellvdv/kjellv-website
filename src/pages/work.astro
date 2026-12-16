@@ -13,7 +13,7 @@ const studies = await caseStudies();
 
 <BaseLayout
   title="Work — Kjell Vandevyvere"
-  description="Selected client work: Willow, ZYGO, SOFICO and Aspire. What each company does, what I was brought in for, and what actually got built."
+  description="Selected client work: Willow, SOFICO and Aspire. What each company does, what I was brought in for, and what actually got built."
 >
   <Nav currentPath="/work" />
 
@@ -34,7 +34,7 @@ const studies = await caseStudies();
     <!-- ─── CASES ─────────────────────────────────────────────────── -->
     <section class="max-w-6xl mx-auto px-6 pb-24 md:pb-32">
       <div class="flex flex-col gap-8">
-        {cases.map((c) => {
+        {cases.filter((c) => c.listed !== false).map((c) => {
           const study = studies.get(c.slug);
           return (
           <article id={c.slug} class="scroll-mt-28 bg-white rounded-3xl border border-divider shadow-soft hover:shadow-lift transition-shadow duration-200 overflow-hidden">
