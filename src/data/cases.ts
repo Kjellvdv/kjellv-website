@@ -52,22 +52,22 @@ export const cases: ClientCase[] = [
   },
   {
     slug: 'zygo',
-    // Off the list since Kjell left ZYGO (2026-12-16); the page stays up by
-    // link, and the case now also lives at veryklear.com/en/case-studies/zygo.
+    // Off the list since Kjell left ZYGO (2026-12-16); the page is shared by
+    // link. Its text is the approved case at veryklear.com/en/case-studies/zygo
+    // (2026-12-21): keep the two in step.
     listed: false,
     name: 'ZYGO',
     logo: '/logos/zygo.png',
     logoClass: 'h-7',
     sector: 'Physical AI and robotics',
-    role: 'Marketing and growth lead',
-    duration: 'Ongoing since February 2026',
-    updated: '2026-11',
+    role: 'Freelance marketing lead',
+    duration: 'February to December 2026',
+    updated: '2026-12',
     what:
       'ZYGO builds a software platform for physical AI agents: robots that take on the dull, dangerous and difficult work so hybrid teams can cover more ground. Deeptech, technical founders, and a category most buyers have not shopped for before.',
     did: [
       'Built the go-to-market motion from scratch, with no marketing function in place',
       'Led positioning and messaging for the new website, live a day before the seed announcement',
-      'Built the after-sale flow in Attio, tracking each robot from order to activation',
       'Set up the CRM in Attio, with website forms routing straight into it',
       'Put prospect detection and visitor tracking in place',
       'Built the content model for the company plus both founders\' personal brands',

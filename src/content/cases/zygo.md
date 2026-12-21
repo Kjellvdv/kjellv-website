@@ -1,54 +1,67 @@
 ---
-title: "ZYGO: from no marketing function to a launch, a website, a CRM and a content engine"
-summary: "ZYGO had technical founders, a seed round to announce and no marketing function. I came in for some PR and ended up building internal tools."
-numbers:
-  - value: "+58%"
-    label: "LinkedIn audience growth across the company page and both founders, first 14 weeks"
-  - value: "16,834"
-    label: "LinkedIn impressions in those same 14 weeks"
-  - value: "2,261"
-    label: "website sessions from April to late June 2026"
-# Hidden on Kjell's call, 2026-12-16: drafts don't build in production.
-status: draft
+title: "ZYGO: from seed funding to the first proof of concept"
+summary: "ZYGO had technical founders, a seed round to announce and no marketing function. Over ten months, I built its marketing foundation and handed it to the team."
+quote:
+  text: "As our freelance marketing consultant, Kjell helped us get our PR strategy on track. He knows what works in 2026 and set us up with the right tooling, so we can keep building our communication and branding ourselves."
+  name: "Arne Depuydt"
+  role: "co-founder and CTO of ZYGO"
+status: published
 published_at: 2026-09-11
 ---
 
 ## Technical founders, a seed round to announce and no marketing function
 
-I joined ZYGO in the middle of February 2026 as its part-time marketing and growth lead, the first new person on the team that year. ZYGO builds the software that lets robots take on dull, dangerous and difficult work, starting with Protector, an autonomous perimeter security solution that runs on a quadruped from its hardware partner inMotion Robotic. The founders, Erik (CEO) and Arne (CTO), had built a team of embedded engineers, navigation specialists and developers, with Altin on UI design. What nobody was doing was marketing. So I dived straight into the first job on the list: the press release for the seed round ZYGO announced four weeks after I started.
+I joined ZYGO in the middle of February 2026 as a freelance marketing lead. ZYGO builds the software that lets robots take on dull, dangerous and difficult work, starting with PUMA Protector, which runs autonomous security patrols on a four-legged robot from its hardware partner inMotion Robotic. The founders, Erik (CEO) and Arne (CTO), had built a team of embedded engineers, navigation specialists and developers. But nobody was doing marketing.
 
-The work never had a long strategy phase up front. It ran as a string of projects, each started when the company needed it next: the launch, the website, the CRM and the content.
+One of my first jobs was to write the press release for the seed round. The last story I worked on, in November, was [ZYGO's first proof of concept](https://www.zygo.be/news/puma-protector-first-project). Everything in between went into ongoing online visibility, some operational support and a marketing foundation the team could run itself.
 
-## The launch: two announcements a week apart, and a way to see who came looking
 
-Before anyone could write a press release, ZYGO needed one agreed way to say what it sells. That part went quickly, because Erik already had a clear picture of what ZYGO was and what it offered. What we still had to find was the right word for it. Robotics company, software company and platform were all on the table, and "operating system" got dropped because ZYGO does more than the OS layer. The seed announcement went out on 13 March describing ZYGO as a software platform for Physical AI agents, and that's still how the site introduces the company today.
+## The launch: one description of ZYGO, a new website and two press releases
 
-I wrote that press release, and a week later a second one, in which ZYGO and inMotion Robotic unveiled Protector together. De Tijd ran the seed story the same day it went out. On LinkedIn, Erik and Arne announced the round on their own profiles as well as on the company page, and their two personal posts became the most-engaged posts across all three accounts in ZYGO's first fourteen weeks.
+Before the first press release, ZYGO needed one agreed way to say what it sells. Robotics company, software company and platform were all on the table, and "operating system" got dropped because ZYGO does more than the OS layer. So the seed announcement on 13 March described ZYGO as a software platform for Physical AI agents, and that's still how the site introduces the company today.
 
-A launch is also the moment people come looking, so it needed a way to see who they were. I put Rybbit on the site for visitor analytics on the day it went live, then added Snitcher in early April, which names the companies behind anonymous visits. That second tool is what later made the CRM worth building.
-
-## The website: rebuilt with Altin and live a day before the announcement
-
-Altin, ZYGO's in-house UI designer, designed the new site. I wrote the copy, planned the pages and built a good share of it with him in Webflow, and it went live on 12 March. The first version carried what the launch needed: a homepage, a Protector page, and investor and press pages to hold the releases and the coverage that followed.
+ZYGO's in-house UI designer designed the new website, and I wrote the copy, planned the pages and built a good share of it with him in Webflow. It went live on 12 March, a day before the announcement.
 
 ![The ZYGO homepage hero in September 2026](./zygo/zygo-homepage-hero-sep-2026.png)
 
-The site kept growing after launch. Contact and about pages came next, then a careers section with a page per role and application forms in Tally that forward straight to Erik and Arne, a route for spontaneous applications, a custom cookie banner, and a round of SEO fixes from an Ahrefs audit.
+A week after the press release and [an article in De Tijd](https://www.tijd.be/ondernemen/technologie/west-vlaamse-robothonden-maken-zich-klaar-voor-beveiligingstaken/10652350.html) came a second press release, in which ZYGO and inMotion Robotic unveiled Protector together.
 
-Careers turned out to be the surprise. Between April and late June it was the second-busiest page on the site after the homepage, with the AI engineer role right behind it.
+## Online visibility: new pages, three LinkedIn accounts and one story everywhere
 
-## The CRM: one Attio workspace for sales, hiring, press and, later, robots
+After the launch, the site expanded whenever the company needed a new page, an investor page among them, and got fine-tuned along the way with things like a custom cookie banner, custom forms and a 404 page where Protector patrols the route and finds nothing. ZYGO also grew that year, from seven desks to sixteen, so employer branding became part of the plan too, from the careers pages to posts welcoming new colleagues.
 
-In April, ZYGO's relationships still lived in the founders' inboxes. I set up Attio with separate lists for sales, recruiting, press, and partners and suppliers, and cleaned up the entries it had created automatically. The website's contact form now feeds straight into the right list, and Snitcher adds the companies it spots on the site.
+<video src="/cases/zygo/protector-patrol.mp4" poster="/cases/zygo/protector-patrol-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Animation of Protector, ZYGO's four-legged security robot, on patrol" class="mx-auto w-full max-w-[420px] rounded-3xl"></video>
 
-Once the system of record existed, the next systems landed on it. In July, Erik, Arne and I mapped how a robot moves from order to activation, and I built a first version of that tracking inside Attio. Where it goes from here is still open. ZYGO could keep building on Attio, move to a dedicated ERP, or build a tool of its own. To test that last route, I've mocked up an interface with Claude, which Anthony, ZYGO's back-end developer, could take further if that's the way ZYGO goes.
+On LinkedIn, ZYGO published from three accounts: the company page, Erik's and Arne's. All three started from a small following, so we decided early to build the founders' profiles alongside the company's, each with its own content plan. Erik wrote about business development, events and the case for ZYGO, Arne about the platform and the engineering calls behind it, and the company page about ZYGO itself, including the robot footage I filmed with the team, which drew some of the widest reach ZYGO got. I also supported the team with content before and after events such as Hannover Messe and Deloitte's Rising Star final. The longer pieces started with interviews, like the blog on [what AI-native engineering looks like at ZYGO](https://www.zygo.be/news/engineering-at-zygo).
 
-## Social media: a company page and two founders, each with their own voice
+AI tools like ChatGPT and Google's AI Overviews now piece together what a company does from everything written about it, partners' pages included, and when the names don't match, neither do the answers. So I also checked how partners described ZYGO, and put the product names in a one-page list of definitions.
 
-ZYGO publishes from three LinkedIn accounts: the company page, Erik's and Arne's. We decided from the start to build the founders' profiles alongside the company's, because all three were starting from a small following. So each account gets its own content plan. Erik writes from the CEO's seat about business development and fundraising, Arne about the platform and the engineering calls behind it, and the company page covers ZYGO itself.
+The audience grew along the way: the company page went from 435 to 922 followers over the year, and Google search sent 2,060 visits to the site, many of them from candidates, but also from potential investors and buyers.
 
-![A ZYGO LinkedIn post quoting Arne, CTO: most robotics companies build the best robot, we connect the best ones](./zygo/linkedin-post-best-robot-vs-best-platform.jpg)
+## The handover: a toolkit so the team carries on without me
 
-Most of the social content builds on longer pieces on the website, and those start with interviews. In April I sat down with most of the team, from the embedded engineers to Arne and Altin, to talk about how they work with AI and alongside robots, and with Erik in June. The first piece to go live was a blog on [what AI-native engineering looks like at ZYGO](https://www.zygo.be/news/engineering-at-zygo), and the longer pieces for investors and buyers are built the same way. The rest of the feed is the day-to-day of a growing company: events like Hannover Messe, new colleagues joining, and the robot footage I film with the team, which draws some of the widest reach ZYGO gets.
+In April, I set up Attio as ZYGO's CRM. I also built an overview so the founders could keep an eye on which companies were engaging with the website and their LinkedIn channel, and every quarter they got one report on LinkedIn, Google search and the website's visitors.
 
-In the first fourteen weeks, from 18 February to 27 May, the three accounts published 44 posts, reached 16,834 impressions and grew their combined audience by 58%. ZYGO now gets a regular one-page social and website report, so the founders can see what's working without logging into anything.
+When my temporary project ended in December, I left ZYGO a set of kits and skills, among them:
+
+- **LinkedIn kit:** a Claude skill that writes and designs posts for the company page and both founders
+- **Brand kit:** a Claude skill with the logos, fonts, colours and design rules for Protector visuals
+- **Quarterly report:** a Claude skill that builds the report on LinkedIn, Google search and the website's visitors
+- **Presentation template:** a template for pitch decks and every other presentation
+- **Timeline:** a record of every milestone and achievement since ZYGO started
+- **Onboarding guide:** a guide for new hires, from their LinkedIn profile to where the brand assets live
+
+Next to those came a clean list of the marketing subscriptions and what depends on them, drafts of unpublished content, and the output of the operational support I did along the way.
+
+In November, before I'd even left, ZYGO's business and support manager, who joined in September, published a new job on the website and announced it on LinkedIn with a carousel, without any help from me. She's also been eagerly using the brand kit for all sorts of documents and even printed signs.
+
+## The difference: ZYGO's marketing in February and in December
+
+| February 2026 | December 2026 |
+|---|---|
+| No agreed way to describe ZYGO | One description on the site and in every press release |
+| A simple HTML website | A new website that grew with the company |
+| 435 followers on the company page | 922 followers on the company page |
+| Contacts in the founders' inboxes | Contacts in one CRM |
+| No overview of which companies engaged | An overview of which companies engage, plus a quarterly report |
+| Nobody doing marketing | A team running its own marketing with the handover kits |
