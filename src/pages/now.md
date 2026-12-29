@@ -14,7 +14,7 @@ I've used the last two weeks of the year to wrap a few things up. For one, I've 
 
 It's been a time to reflect, too. If I had to pick one word for 2027, it would be effort: doing things for people that clearly took time, and meeting them in person again. After a year of building AI setups, I don't think using AI for its own sake gets anyone far. But using it to free up time for that kind of effort does, and that's what I want to do myself.
 
-So my goal for next year is 24 events. That could be a one-on-one, a smaller community event or the odd conference. I've already signed up for six, and I have a few people in mind for a one-on-one. If you run something small, let me know. And if you fancy a coffee, [pick a time here](https://clndr.kjellv.com/book/friends).
+So my goal for next year is 24 events. That could be a one-on-one, a smaller community event or the odd conference. I've already signed up for six, and I have a few people in mind for a one-on-one. If you run something small, let me know. And if you fancy an online coffee, [pick a time here](https://clndr.kjellv.com/book/friends).
 
 ## Archive
 

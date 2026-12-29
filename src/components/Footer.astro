@@ -1,6 +1,24 @@
 ---
 // Band surface, same as the client-logo strip. The coral CTA above it is the
 // page's one loud moment, so the footer stays quiet and lets it land.
+//
+// Two link columns: pages on this site on the left, everything that leaves
+// the site on the right (LinkedIn, Very Klear, email, the side projects).
+const sitePages = [
+  { href: '/blog/', label: 'Articles' },
+  { href: '/work/', label: 'Work' },
+  { href: '/about/', label: 'About' },
+  { href: '/now/', label: 'Now page' },
+  { href: '/friends/', label: 'Friends' },
+];
+
+const projects = [
+  { href: 'https://vcrater.com', label: 'VC Rater' },
+  { href: 'https://thecopygalaxy.com', label: 'The Copy Galaxy' },
+  { href: 'https://hexking.vercel.app', label: 'Hexking' },
+];
+
+const linkClass = 'text-sm font-body text-text-secondary hover:text-text-main transition-colors';
 ---
 
 <footer class="bg-bg-secondary border-t border-divider">
@@ -18,39 +36,34 @@
       </div>
 
       <!-- Links -->
-      <div class="flex flex-col gap-3 sm:items-end">
-        <a
-          href="https://www.linkedin.com/in/kjellvandevyvere/"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="text-sm font-body font-600 text-coral hover:text-coral/80 transition-colors"
-        >
-          LinkedIn →
-        </a>
-        <a href="/now/" class="text-sm font-body text-text-secondary hover:text-text-main transition-colors">
-          Now page
-        </a>
-        <a href="/friends/" class="text-sm font-body text-text-secondary hover:text-text-main transition-colors">
-          Friends
-        </a>
-        <a href="/about/" class="text-sm font-body text-text-secondary hover:text-text-main transition-colors">
-          About
-        </a>
-        <a href="/work/" class="text-sm font-body text-text-secondary hover:text-text-main transition-colors">
-          Work
-        </a>
-        <a href="https://www.veryklear.com" class="text-sm font-body text-text-secondary hover:text-text-main transition-colors">
-          Very Klear &rarr;
-        </a>
-        <a href="/blog/" class="text-sm font-body text-text-secondary hover:text-text-main transition-colors">
-          Articles
-        </a>
-        <a
-          href="mailto:kjell@kjellv.com"
-          class="text-sm font-body text-text-secondary hover:text-text-main transition-colors"
-        >
-          kjell@kjellv.com
-        </a>
+      <div class="grid grid-cols-2 gap-x-14 gap-y-3">
+
+        <!-- On this site -->
+        <nav aria-label="Footer" class="flex flex-col gap-3">
+          {sitePages.map(({ href, label }) => (
+            <a href={href} class={linkClass}>{label}</a>
+          ))}
+        </nav>
+
+        <!-- Elsewhere -->
+        <div class="flex flex-col gap-3">
+          <a
+            href="https://www.linkedin.com/in/kjellvandevyvere/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-sm font-body font-600 text-coral hover:text-coral/80 transition-colors"
+          >
+            LinkedIn &rarr;
+          </a>
+          <a href="https://www.veryklear.com" class={linkClass}>Very Klear &rarr;</a>
+          <a href="mailto:kjell@kjellv.com" class={linkClass}>kjell@kjellv.com</a>
+          <div class="flex flex-col gap-3 pt-4">
+            {projects.map(({ href, label }) => (
+              <a href={href} target="_blank" rel="noopener noreferrer" class={linkClass}>{label} &rarr;</a>
+            ))}
+          </div>
+        </div>
+
       </div>
 
     </div>
