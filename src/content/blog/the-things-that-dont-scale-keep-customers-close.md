@@ -12,11 +12,11 @@ primary_keyword: things that don't scale
 
 Every now and then, a customer at Willow starts our check-in call with a confession. It goes something like this: "My social media has been slacking, but I saw we had this call coming up, so I started writing some drafts."
 
-Willow is an AI social media tool for B2B service firms, so you'd expect the software to do the nudging. But online calls with social media coaches have been a core piece of the offer for years. And they are still what get many people to take action.
+Willow is an AI social media tool for B2B service firms, so you'd expect the software to do the nudging. But online calls with social media coaches have been a core piece of the offer for years. And they still get many people to take action.
 
 Those calls are a textbook case of things that don't scale. You can automate the invitation, the reminder and the summary, and by now you could probably automate the coaching too. 
 
-But at the end of the day, people show up because there's another person on the other side who cares about them and wants to help them succeed.
+But people show up because there's another person on the other side who cares about them and wants to help them succeed.
 
 ## Customers follow through for a person
 
@@ -24,7 +24,7 @@ An AI agent can be faster than I am, and at times it's more rational too. But I 
 
 Take Stijn Boussemaere, co-founder of the cybersecurity company Spinae. He used to have a calendar reminder that said "marketing", but other priorities still won. Then he got a system and a coach, and in his first year with Willow, he finally posted [almost once a week](https://willow.co/customer-spinae).
 
-The lawyers at LM&DS acknowledged it too: ["Willow is a great tool, but for us, the coaching really makes the difference."](https://willow.co/customer-lmds) They also called it a motivator to keep thinking about new posts. Their impressions doubled in a year, and although coaching won't have done that alone, it helped them show up week after week.
+The lawyers at LM&DS acknowledged it too: ["Willow is a great tool, but for us, the coaching really makes the difference."](https://willow.co/customer-lmds) They also called it a motivator to keep thinking about new posts. Their impressions doubled in a year, and although coaching won't have done that alone, it helped them keep going.
 
 There's a theory behind this too. In 2011, [David Mohr and his colleagues](https://pmc.ncbi.nlm.nih.gov/articles/PMC3221353) tried to explain why people stick with online health programmes better when a human supports them than when they only get automated reminders. Their answer was accountability to someone they trust, and it works by phone or email too. It's a model from health care and not proof for software, yet it describes what I see at Willow. Customers value that someone has their back.
 
@@ -34,7 +34,7 @@ Now that so much is instant, effort stands out. If you can see that something to
 
 The best illustration I found is about bad handwriting. In [an experiment with 2,000 customers of an online shop](https://www.bschool.cuhk.edu.hk/events/sincerity-begets-business-on-the-effectiveness-of-appreciation-letters-in-inducing-repeat-online-purchase), handwritten letters got more people to buy again, while printed letters and photocopies of handwritten ones didn't. Interestingly, the badly written letters worked better than the neat ones. The researchers think that's because messy handwriting suggests the seller sat down and wrote it personally.
 
-But a handwritten card isn't a magic trick. When a German opera house sent [cards to past donors](https://doi.org/10.1017/eec.2025.10033), the handwritten ones didn't bring in significantly more than the printed ones. The difference between the two examples is that the formed didn't directly ask for a repeat payment, while the latter did. So there's definitely another lesson it there as well.
+But a handwritten card isn't a magic trick. When a German opera house sent [cards to past donors](https://doi.org/10.1017/eec.2025.10033), the handwritten ones didn't bring in significantly more than the printed ones. The shop's letters came with an order, as a thank-you, while the opera's cards also asked for a new donation. So my guess is that effort counts for less when there's a request attached.
 
 It also matters who gets the card. In [another experiment with an online retailer](https://experts.mcmaster.ca/scholarly-works/3842327), a handwritten note made loyal customers spend more, but it did nothing for the others.
 
@@ -48,7 +48,7 @@ You know the emails. "I see you work at this company." "I see you read that arti
 
 Now picture someone you already work with who finds out what your favourite football team is, and sends you a mug of that team. They also looked something up, but then they did something with it for you. They picked it, paid for it and got it to your desk.
 
-Leads would remember that mug and who sent it, because they can see the effort that went into it. When they don't notice the effort, but spot a fake personalised email, they're more likely to ignore you, and you're more likely to lose reputation.
+You'd remember that mug and who sent it, because you can see the effort that went into it. And when a customer remembers you for something like that, you're no longer just another supplier.
 
 ## Automate the tracking and edit every email
 
