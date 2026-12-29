@@ -34,7 +34,7 @@ export const cases: ClientCase[] = [
     logo: '/logos/willow.png',
     logoClass: 'h-7',
     sector: 'AI social media for professional services',
-    role: 'Marketing lead and customer success',
+    role: 'Freelance marketing lead',
     duration: '2+ years, ongoing',
     updated: '2026-11',
     what:
@@ -42,7 +42,7 @@ export const cases: ClientCase[] = [
     did: [
       'Run the social media programme',
       'Relaunched the website: migrated off Webflow, rebuilt with Claude, and shipped it without an SEO hit',
-      'Grew willow.co to 620 pages in two languages, with automated checks for redirects, schema and translations',
+      'Grew willow.co to hundreds of pages in two languages, with automated checks for redirects, schema and translations',
       'Moved the average Google position from 15 to 9 in a year, with clicks steady near 1,000 a month',
       'Built the customer case study engine: a new story every week, nearly fully automated from meeting notes, analytics and emails',
       'Wrote the onboarding email sequence new customers land in',

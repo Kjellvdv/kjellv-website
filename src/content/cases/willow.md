@@ -4,8 +4,8 @@ summary: "Content marketing, sales enablement and product marketing for Willow, 
 numbers:
   - value: "40+"
     label: "customer stories written for Willow"
-  - value: "580+"
-    label: "pages on the new willow.co, in English and Dutch"
+  - value: "Hundreds"
+    label: "of pages on the new willow.co, in English and Dutch"
 quote:
   text: "I genuinely love working with Kjell, for the creative ideas and the critical eye. He dares to give feedback in a constructive and honest way (and I'm not always the easiest person to change my mind, I have to admit), keeps me sharp, and brings inspiration and consistency to my content at the same time. It's exactly that combination that makes the difference for me!"
   name: "Inge Neels"
@@ -75,9 +75,9 @@ Willow Create mattered for retention too. When I joined, Willow's net revenue re
 
 ## Mid 2026: rebuilding willow.co in a month
 
-In the summer of 2026, Willow got a completely new website: a new design, a new build, and a move off Webflow. Ludwig designed the new look and handed me the design files on 6 July, and I built the rest in Claude and Claude Design, working from a shared Claude account. By launch, the English site ran to around 290 pages: the homepage and pricing page, 44 customer stories, 87 blog posts, 65 course chapters, 28 comparison pages and 44 support articles. Along the way I improved the comparison pages and generated new images for the resources page with OpenAI. The site's images still loaded from Webflow's servers, 384 of them, so I moved those onto the new site too, and set up redirects so every old link kept working. The Dutch versions followed within days of launch, which takes the site to more than 580 pages today.
+In the summer of 2026, Willow got a completely new website: a new design, a new build, and a move off Webflow. Ludwig designed the new look and handed me the design files on 6 July, and I built the rest in Claude and Claude Design, working from a shared Claude account. By launch, the English site ran to a few hundred pages: the homepage and pricing page, 44 customer stories, 87 blog posts, 65 course chapters, the comparison pages and 44 support articles. Along the way I improved the comparison pages and generated new images for the resources page with OpenAI. The site's images still loaded from Webflow's servers, 384 of them, so I moved those onto the new site too, and set up redirects so every old link kept working. The Dutch versions followed within days of launch, which takes the site to hundreds of pages in two languages today.
 
-On 7 August, Koen, Willow's CTO, and I ran the migration together at half past one, and fifteen minutes later the site was live on Netlify. After launch I ran an Ahrefs audit and fixed what it flagged: redirects, meta descriptions, a few 404s. Google's PageSpeed test now scores the homepage 90 for performance and 100 for accessibility, best practices and SEO. Search traffic came through the switch intact, with 901 clicks in the four weeks after launch against 895 in the four weeks before.
+On 7 August, Koen, Willow's CTO, and I ran the migration together at half past one, and fifteen minutes later the site was live on Netlify. After launch I ran an Ahrefs audit and fixed what it flagged: redirects, meta descriptions, a few 404s. Google's PageSpeed test now scores the homepage 96 on mobile and 100 on desktop. Search traffic came through the switch intact, with 901 clicks in the four weeks after launch against 895 in the four weeks before.
 
 ![willow.co in August 2026, with customer results in the hero](./willow/homepage-2026.png)
 
