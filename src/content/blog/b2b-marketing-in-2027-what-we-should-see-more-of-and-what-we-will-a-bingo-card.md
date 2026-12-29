@@ -4,7 +4,7 @@ meta_description: "What B2B marketing should see more of in 2027, and what it
   will see more of: nine lines for your next meeting, on a bingo
   card."
 category: Marketing
-status: draft
+status: published
 published_at: 2026-12-29
 leaf_id: 24
 primary_keyword: B2B marketing bingo
