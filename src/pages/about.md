@@ -1,20 +1,10 @@
 ---
 layout: ../layouts/Page.astro
 title: "About Kjell Vandevyvere"
-description: "Who I am, where I'm based and how I ended up building the systems behind content."
+description: "Who I am and how I ended up building the systems behind content."
 ---
 
 I'm a B2B marketer from Ypres, Belgium, and the founder of [Very Klear](https://www.veryklear.com). I build the systems behind content: the positioning written down as files, the pipelines that draft from them, and my own check on every piece before it ships. I've freelanced since 2019 and worked full-time for myself since 2021.
-
-## What I do now
-
-At Very Klear, I run content marketing for B2B companies as one system: it starts from positioning, AI drafts from it, and I check every piece before it goes out ([here's how that setup works](/blog/how-i-use-ai-for-b2b-marketing/)). I also lead marketing at [Willow](https://www.willow.co), where I rebuilt willow.co into a 620-page site in two languages and write a customer story every week.
-
-Next to that, I [write](/blog/) about what AI changes in marketing work and about the craft of writing, and I'm building a content engineering tool. What I'm up to this month is on the [Now page](/now/).
-
-## Where I'm based
-
-I live in Ypres, and I speak Dutch, English and Spanish, plus some French. That comes partly from an MA in Multilingual Communication at Ghent University, and partly from years abroad: before marketing became my work, I taught English in Bolivia. Later, I hosted 35 podcast episodes on writing and social media.
 
 ## My background
 
