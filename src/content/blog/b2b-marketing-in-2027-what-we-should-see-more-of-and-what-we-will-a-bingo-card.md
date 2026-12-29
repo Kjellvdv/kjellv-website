@@ -1,31 +1,32 @@
 ---
-title: "B2B marketing in 2027: what we should see more of, and what we will (a
-  bingo card)"
+title: "B2B marketing in 2027: what we will see vs what we should see"
 meta_description: "What B2B marketing should see more of in 2027, and what it
   will see more of: nine lines for your next meeting, on a bingo
   card."
 category: Marketing
 status: draft
-published_at: 2026-12-22
+published_at: 2026-12-29
 leaf_id: 24
 primary_keyword: B2B marketing bingo
 ---
 
-It's that time of year again when everyone writes their predictions for 2027. I think more of them will be the same, because most people won't even have thought about them by themselves. 
+It's that time of year again when everyone writes their predictions for 2027. I think more of these predictions will look similar, because most people won't even have thought about them by themselves.
 
-Even though I had most of my social media predictions for 2026 right, I don't really know what to expect for 2027 apart from more of the same and things we cannot even imagine yet. 
+I haven't read many predictions yet and I haven't fully outsourced this to AI, so I'm trying to present my real thoughts for 2027 here.
 
-So this year, I made a little 2027 Bingo. And I'll wrap it up with a few things I'd love to see more of in 2027, but we'll need some sensible people in charge for that. 
+But it's difficult. Even though I had most of my social media predictions for 2026 right, I don't really know what to expect for 2027 apart from more of the same and some big surprises we cannot even imagine yet. 
+
+So this year, I made a little 2027 Bingo. And I'll wrap it up with a few things I'd love to see more of in 2027. But for those to happen, we'll need some sensible people in charge. 
 
 ## What we will see more of in 2027 BINGO
 
-Most of what's on this list isn't new. You've probably heard most of it already if you're in the B2B SaaS/AI bubble. But you just know it'll keep popping up more and more.
+Most of what's on this list isn't new. You've probably heard most of it already if you're in the B2B SaaS/AI bubble. But you just know it'll keep popping up more and more this year.
 
 If you're lucky, you might even have a full card by the end of Q1.
 
 ### 1. "Why doesn't ChatGPT mention us?"
 
-Usually followed by a long list of recommendations, conveniently made by ChatGPT as well.
+Usually followed by a long list of recommendations, conveniently made by ChatGPT or Claude as well.
 
 ### 2. "Can you make it sound less like AI?"
 
@@ -33,7 +34,7 @@ Obviously this isn't a request to a human writer, but a prompt.
 
 ### 3. "I built it myself this weekend"
 
-Who hasn't. Now, will you hand it over? Trash it? Or try to maintain it yourself (I actually do, but it takes quite a bit of work).
+Who hasn't. Now, will you hand it over? Trash it? Or try to maintain it yourself? (I actually do, but it takes quite a bit of work).
 
 ### 4. "Let's start a podcast"
 
@@ -53,36 +54,54 @@ We've all been there. You've got a bunch of data. Claude writes an internal repo
 
 ### 8. More AI notetakers than people in the call
 
-Ping. Ping. Ping. 
+Ping. Ping. Ping. Fathom, Granola and Leexi joined the call. And that's if you're lucky. If not, you're not even aware the call is being recorded. 
 
 ### 9. Making new dashboards instead of using the existing ones
 
-The old one still works, but nobody remembers where it is. So now there are six, and they all show a different number of leads.
-
-If you get a full row before the end of January, let me know.
+Building is more exciting than reading, right? So every week you get a new dashboard hoarding lots of data. The builder is proud to present it. No one care to look at it. 
 
 ## What we should see more of in 2027
 
 ### 1. In-person events
 
-Anyone can fill a feed now, so everybody does. But nobody can generate an evening with thirty people in a room who all have the same problem. And you learn more there too, because people will tell you things over a drink that they'd never type into a form.
+Content creation became easier than ever and standing out online became more difficult. At the same time, you notice that people are craving more time away from screens, away from socials, and away from AI.
 
-It doesn't have to be a big conference with a stand and a tote bag, either. A breakfast with ten clients or a small workshop counts just as much.
+So companies that can create great in-person events will be ahead in 2027. And I don't mean another big conference with vanilla stands and tote bags.
+
+I mean, off the record, small experiences that bring like-minded people together. 
+
+Or out of the box experiences that lean into what people care about. Like family experiences instead of executive dinners, like Adam Carr suggests here: https://www.linkedin.com/feed/update/urn:li:activity:7540808617445343236/
 
 ### 2. Things that don't scale, next to AI projects that do
 
-Scale what you can, so you get more time for the things that don't scale. Let AI do the reporting, the first drafts and the reformatting, for instance. Then spend the hours you win on calling a client without an agenda, writing a message by hand or driving to someone's office.
+I'm all for AI replacing the boring work, not the people. The problem we see now is that all too often AI is used for things we don't really need like yet another dashboard (see the bingo card). 
 
-That second step is where it usually goes wrong, though. Because AI makes everything feel possible, the hours you save fill up with more AI projects before you've noticed (guilty).
+But when we use AI to cut out the boring, repetitive work, it frees up time for things that don't scale: more human support, personal notes, customer calls... 
 
-### 3. Experts embracing AI instead of bashing it without trying
+It's a note to myself as well: don't fill the extra hours with more AI work, but spend it closer to people.
 
-Experts have the most to gain from AI, because they can tell when it's wrong. Yet some of them wrote it off after one bad answer two years ago and haven't opened it since.
+For the past two years or so, people have argued that **taste** is what separates good AI use from bad use. Now, the focus will be on **effort**.
 
-There's plenty to criticise, and I'd love to hear it from people who've used it every day for a month. But as long as the experts stay away, the people with a basic grasp of the topic keep publishing, and so that's what we all get to read.
+AI's taste has improved a lot. Especially with the right context and instructions. But AI cannot replace human effort. So it's not as much about the result, but about showing you care enough to put in the effort, even if it's not the most efficient process.
 
-### 4. Conversations with customers instead of AI feedback
+### 3. Conversations with customers instead of AI feedback
 
-AI will happily play your ideal customer and review your homepage in ten seconds. It's handy for a first check, and I use it for that too. But it's never had to defend your invoice to a boss, and your customers have.
+Talking to customers has been a pain point for many founders for many years. Building a new feature is more fun than marketing. Even marketing is less scary than actually talking to a customer.
 
-So call three of them. Ask what they were trying to fix when they found you, and write down the exact words they use. That's feedback your competitors can't prompt.
+AI feedback kind of solved it for them. It's fast and not scary. But it's average. As I argued above, AI dramatically speeds up our work. You can choose to 10x the amount of features you add. Or you can 2x it and spend the rest of your time on things that don't scale, such as talking to your customers.
+
+You'll learn a lot, and you'll have happier customers. There's nothing to lose. 
+
+### 4. Experts embracing AI instead of bashing it without trying
+
+Many experts, especially creatives, have written off AI without giving it a proper chance. I understand their ethical POV, but it's a bit of a red herring.
+
+Because they are against it, they believe it's bad and that everything about it sucks. (Too many wrote it off after one bad answer two years ago and haven't opened it since.)
+
+I'm fully convinced, that if would give a creative access to my setup, they would still write amazing stuff, but more efficiently.
+
+That might not be what they want, but if they embrace AI, they will reach new heights.
+
+In summary, experts have the most to gain from AI, because they can tell when it's wrong. 
+
+But as long as the experts stay away, the people with a basic grasp of the topic keep publishing, and so that's what we all get to read.
