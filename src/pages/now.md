@@ -1,14 +1,50 @@
 ---
 layout: ../layouts/Page.astro
-title: "About Kjell Vandevyvere"
-description: "What I'm working on at the moment, how I got here, and an archive of everything I was doing before that."
+title: "Now"
+description: "What I'm working on at the moment, and an archive of everything I was doing before that."
 ---
 
-([Read about my background](#background))
+(My background is on the [About page](/about/).)
 
 ## Recent activities
 
-*Last update:* 7 May
+*Last update:* 29 December 2026
+
+I've used the last two weeks of the year to wrap a few things up. For one, I've reworked both my websites: kjellv.com is now a personal site, and client work runs through [Very Klear](https://www.veryklear.com). I've also been thinking about what I want to offer next year, about content engineering (the systems behind content I've been building all year), and about where B2B marketing is heading. That last one turned into a post: [B2B marketing in 2027: what we will see vs what we should see](/blog/b2b-marketing-in-2027-what-we-should-see-more-of-and-what-we-will-a-bingo-card/).
+
+It's been a time to reflect, too. If I had to pick one word for 2027, it would be effort: doing things for people that clearly took time, and meeting them in person again. After a year of building AI setups, I don't think using AI for its own sake gets anyone far. But using it to free up time for that kind of effort does, and that's what I want to do myself.
+
+So my goal for next year is 24 events. That could be a one-on-one, a smaller community event or the odd conference. I've already signed up for six, and I have a few people in mind for a one-on-one. If you run something small, or fancy a coffee, let me know.
+
+Finally, my collaboration with ZYGO has come to an end. We worked together for almost a year, and I'm glad I could help them along the way and hand over useful skills. It was an interesting project for me too, because I learned a lot about what I like in my work, and about what a successful wrap-up of a project looks like.
+
+## Archive
+
+### 4 December 2026
+
+Back in January, my wife told me about nine-year cycles, with the old one closing in 2025 and a new one opening this year. I called it BS and joked that this would be the year we'd separate. We're still together, but I'll admit the rest of her theory held up in a way.
+
+First proof: we had to find a new place this year, in a rental market that's brutal right now. Rents are so high and there's so little on offer that we considered buying, but buying comes with its own complications, like high interest rates, so that search hung over us for months. We've now finally found something, though, and it feels good to have that behind us.
+
+A few months ago, I returned to the gym and started playing football again. My body isn't entirely on board yet, as a few minor issues keep popping up during football. But the gym's been going well, and muscle memory fortunately doesn't seem to be a myth.
+
+Professionally, things are changing too. Two client projects, SOFICO and ZYGO, wrapped up in the second half of this year, so I'm looking for something new. And this might be the biggest change ahead.
+
+I'm still considering options, like something full-time, something similar to what I've been doing, or more of an agency approach.
+
+One of the things that grabs my attention is content engineering. Over the past year, I've built a lot of systems around content: positioning and voice written down in files, AI pipelines that draft from them, and checks that catch what drifts.
+
+Financially, it was also a fine year, just not as good as last year. I'd expected that, but the last quarter wasn't fantastic, so getting back on track is high on next year's priority list. Still, I trust my skills, and mostly I just have to start showing up more.
+
+Finally, some updates on my January thoughts.
+
+I was toying with the idea of turning my Obsidian notes into a personal knowledge agent. It went a lot further than that. Obsidian is still my second brain, but I've built an entire marketing and goal tracking system around it. Looking back at all the AI automations, tools and setups I've built this year, I'm a bit amazed myself.
+
+One of the tools I've made is [VC Rater](https://vcrater.com/). It's a fund matcher that helps founders find the right investors. I just made it public and free to use. I'd put too much work into it to just archive it. So it stays live as a side project, and we'll see where it goes. If you're raising, give it a go, and drop me a message on [LinkedIn](https://www.linkedin.com/in/kjellvandevyvere/) with feedback.
+
+As for the 48 books I planned to read this year: if I get to 10, I'll call it an achievement.
+
+### 7 May 2026
 
 In the past few months, I’ve been [building a lot with Claude Code](http://vibing.kjellv.com) – the most useful things are a GTM dashboard that helps me define positioning, messaging etc fast for my clients or new brands. I also have a goal tracker that tracks weekly, quarterly goals and daily activities. It’s been very useful to reflect and keep track of what I do.
 
@@ -16,23 +52,7 @@ On a professional basis, things are going pretty well with commitments across Wi
 
 Next to this, I’ve bought a new domain for a new project that might actually be worth the effort. I haven’t started yet but hope to get an mvp ready soon.
 
-Finally, I’ve developed an online boardgame names [Hexking](http://hexking.vercel.app). Give it a go. Drop me a message on [LinkedIn](https://www.linkedin.com/in/kjellvandevyvere/) if you have feedback!
-
-<span id="background"></span>
-
-## What’s Kjell’s background?
-
-Born and raised in Belgium, matured all over the globe. I’ve lived in Spain, the UK, Bolivia and Peru. I also spent a brief period in Uganda.
-
-I’ve always wanted to have my own business and become a freelancer, probably since reading the 4-Hour Workweek or so. But I was scared of taking the leap and finding excuses not to. But at the height of Covid-19, I lost my job and there was no way I’d find another good-paying job in Bolivia at that time. So I had to take the leap. And still, I didn’t…
-
-In 2020 and most of 2021, I did some odd writing gigs. But I mainly focused on building a small audience on Twitter, making a podcast and creating writing guides.
-
-Somehow it was a loss of time and somehow it wasn’t. I learned lots. And I made many friends and connections I still benefit from.
-
-Then in October 2021, I moved back to Belgium and finally made the call. I became a full-time freelancer. You can read more about my story [here](/blog/short-bio/).
-
-## Archive
+Finally, I’ve developed an online board game named [Hexking](http://hexking.vercel.app). Give it a go. Drop me a message on [LinkedIn](https://www.linkedin.com/in/kjellvandevyvere/) if you have feedback!
 
 ### 21 January 2026
 
@@ -64,11 +84,11 @@ In terms of sports, let’s not talk about it.
 
 Give [www.heywill.ai](http://heywill.ai) a go while you’re here. OK?
 
-### *17 April 202*5
+### 17 April 2025
 
 I started the year with lots of ambitious ideas, as it usually goes. In January, I exercised almost daily. In February, I didn’t drink any alcohol. In March, I already stopped with my monthly challenges. With two kids and professional deadlines, it just didn’t work anymore.
 
-Professionaly, it’s been super exciting with the launch of [Will](http://www.heywill.ai), Willow’s AI Agent for LinkedIn. We presented him first at SuperNova, a tech festival in Antwerp. And we then launched Will for the big public on [Product Hunt](https://www.producthunt.com/posts/will-manages-your-social-media).
+Professionally, it’s been super exciting with the launch of [Will](http://www.heywill.ai), Willow’s AI Agent for LinkedIn. We presented him first at SuperNova, a tech festival in Antwerp. And we then launched Will for the big public on [Product Hunt](https://www.producthunt.com/posts/will-manages-your-social-media).
 
 Otherwise, I’ve just not had the time for side projects even though I was very ambitious there at the start of the year. I can barely keep up with the ten newsletters I’m subscribed to. Ok, I have 200+ unread ones.
 
