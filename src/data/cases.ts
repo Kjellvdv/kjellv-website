@@ -85,13 +85,13 @@ export const cases: ClientCase[] = [
     what:
       'Will is Willow\'s AI agent for LinkedIn, and it runs entirely through WhatsApp. Send a voice note or a few bullets and it comes back with a post in your own voice, having read your last fifty to learn how you write. No dashboard, no new app to open. Over 1,400 people have started a free trial so far.',
     did: [
-      'Coordinated the Product Hunt launch, which didn\'t make the day\'s top ten or pick up a feature',
       'Ran the LinkedIn ad programme, testing creatives, ICPs and USPs against each other rather than one variable at a time',
       'Built sign-up tracking for a product that lives entirely inside WhatsApp',
       'Worked on UX and onboarding for an app with no interface beyond the conversation',
       'Made the YouTube explainers, with a friend helping on the more entertaining videos',
       'Ran website branding and messaging with a Webflow designer on the homepage, then built the rest of the site and the blog setup myself',
       'Promoted Will at events, including its first public outing at SuperNova in Antwerp',
+      'Coordinated the Product Hunt launch, which didn\'t make the day\'s top ten or pick up a feature',
     ],
   },
   {
