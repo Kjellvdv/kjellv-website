@@ -292,34 +292,3 @@ I do want to create something. That’s why I’ll be building www.thecopygalaxy
 We’ll see.
 
 Let’s gain a few extra X-mas kilos first.
-
-I almost dropped my coffee on my Macbook.
-
-As I was taking a sip of coffee, I remembered I hadn’t written my monthly review yet. Not a big issue, you’d think. But I’m a bit afraid and not feeling to great about last month. So I lost focus for a split second, the cup slipped from my hands, a few drops of coffee went flying through the air, and I recovered my cup just before it hit my keyboard. Phew. No damage.
-
-So what went wrong last month?
-
-Pretty much the same as always. I’m counting on work that’s not 200% confirmed. I was convinced this month would be much better than the previous, but in fact, it was a bit worse.
-
-I could blame my clients for the delays and for not delivering the briefs they had promised. Not replying to emails or pushing back work for weeks isn’t nice, but it’s part of the business. The one to blame is me.
-
-So I’m writing this as a little reminder to myself (and other freelancers). Keep looking for work until the briefs are in your inbox. You never know what might happen between confirming the collaboration and actually starting the work. It could take months.
-
-In terms of numbers, this is what 2024 looks like so far:
-
-|  |  |  |  |
-| --- | --- | --- | --- |
-|  | 2024 | 2023 | 2022 |
-| Clients | 5 | 19 | 24 |
-| Projects | 8 | 38 | 91 |
-| Website projects | 2 | 8 | 10\* |
-| Blog posts | 13 | 50 | 51\* |
-| Other projects/income sources | 2 | 10 | 15\* |
-
-\* unsure about the numbers. Lots of projects were split into multiple invoices.
-
-In other news, I didn’t drink alcohol last month. (In all honesty, I didn’t drink from the 2nd until the 28th — I cheated on the first and last day of the month). Contrary to what most people say after doing a challenge like this, I didn’t experience any chances. Maybe it’s because I don’t drink much anyway. Maybe it’s because the baby gave us a few very difficult nights this month.
-
-This month, I’ll be doing a [veggie challenge](/blog/veggie-challenge/). I’m going to start on the second of the month again because we still have homemade hamburgers in the fridge. I wonder if this is going to have some sort of impact on me.
-
-Finally, there’s something funny about these challenges. I decided on my own to do these challenges but coincidentally, there was a national sober challenge last month and there is a national veggie challenge this month. Next month, I might quit coffee or added sugar. I wonder if there’s going to be a challenge about that too.
