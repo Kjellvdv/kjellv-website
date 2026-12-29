@@ -3,7 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Nav from '../components/Nav.astro';
 import Footer from '../components/Footer.astro';
 
-const lastUpdated = '2 December 2026';
+const lastUpdated = '29 December 2026';
 ---
 
 <BaseLayout
@@ -44,7 +44,7 @@ const lastUpdated = '2 December 2026';
         It does not store cookies of its own. No account system exists. You can read every page without leaving a trace beyond your hosting provider's standard server logs.
       </p>
       <p>
-        The only data I receive directly through this site is what you choose to send me: an email or a reply to a post.
+        The only data I receive directly through this site is what you choose to send me: an email, a meeting booking or a reply to a post.
       </p>
 
       <h2>When you contact me</h2>
@@ -55,20 +55,25 @@ const lastUpdated = '2 December 2026';
         If you reach out on LinkedIn, that conversation happens on LinkedIn's platform under their terms and privacy policy, not mine. I only see what you send me there.
       </p>
       <p>
+        If you book a meeting through my scheduling page at <a href="https://clndr.kjellv.com/book/friends">clndr.kjellv.com</a>, I receive your name, your email address and any message you add. The booking then becomes an event in my Google Calendar with a Google Meet link, so Google processes those details as well. And the call itself runs on Google Meet, under Google's terms and privacy policy.
+      </p>
+      <p>
         Legal basis: legitimate interest (responding to an inquiry you initiated) or consent (where you actively submit information). I do not use this data for marketing unless you explicitly opt in.
       </p>
 
       <h2>How long I keep it</h2>
       <p>
-        Emails are kept as long as the conversation is useful or until you ask me to delete them. If you ask me to delete non-legally-required data, I will.
+        Emails and bookings are kept as long as the conversation is useful or until you ask me to delete them. If you ask me to delete non-legally-required data, I will.
       </p>
 
       <h2>Third-party services</h2>
       <p>
-        The site loads a small number of external resources. None of them track you across sites:
+        The site loads a small number of external resources, and the scheduling page relies on two more services. None of them track you across sites:
       </p>
       <ul>
         <li><strong>Google Fonts:</strong> fonts are served from <code>fonts.googleapis.com</code>. Google may log the IP address involved in the request. No cookies are set.</li>
+        <li><strong>Google Calendar and Google Meet:</strong> only when you book a meeting. The booking becomes a calendar event with a Meet link, which Google processes under its own privacy policy.</li>
+        <li><strong>Railway:</strong> hosts the scheduling page at <code>clndr.kjellv.com</code> and stores the bookings made there.</li>
         <li><strong>LinkedIn:</strong> linked to, never embedded. Nothing loads from LinkedIn unless you click through to it.</li>
         <li><strong>Hosting provider:</strong> standard server logs (IP address, user agent, request path) are retained by the host for operational and security purposes.</li>
       </ul>
