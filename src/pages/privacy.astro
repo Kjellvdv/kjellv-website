@@ -3,7 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Nav from '../components/Nav.astro';
 import Footer from '../components/Footer.astro';
 
-const lastUpdated = '29 December 2026';
+const lastUpdated = '31 December 2026';
 ---
 
 <BaseLayout
@@ -68,12 +68,13 @@ const lastUpdated = '29 December 2026';
 
       <h2>Third-party services</h2>
       <p>
-        The site loads a small number of external resources, and the scheduling page relies on two more services. None of them track you across sites:
+        The site loads a small number of external resources, and the scheduling page relies on three more services. None of them track you across sites:
       </p>
       <ul>
         <li><strong>Google Fonts:</strong> fonts are served from <code>fonts.googleapis.com</code>. Google may log the IP address involved in the request. No cookies are set.</li>
         <li><strong>Google Calendar and Google Meet:</strong> only when you book a meeting. The booking becomes a calendar event with a Meet link, which Google processes under its own privacy policy.</li>
         <li><strong>Railway:</strong> hosts the scheduling page at <code>clndr.kjellv.com</code> and stores the bookings made there.</li>
+        <li><strong>AhaSend:</strong> only when you book a meeting. This Dutch email service sends you a reminder the day before, so it processes your email address and the text of that email.</li>
         <li><strong>LinkedIn:</strong> linked to, never embedded. Nothing loads from LinkedIn unless you click through to it.</li>
         <li><strong>Hosting provider:</strong> standard server logs (IP address, user agent, request path) are retained by the host for operational and security purposes.</li>
       </ul>
